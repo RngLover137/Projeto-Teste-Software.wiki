@@ -1,2 +1,2 @@
-Desenvolver uma plataforma digital para a gestão colaborativa do cuidado domiciliar, visando a distribuição equilibrada de tarefas entre os membros da rede de apoio do paciente.
+Desenvolver uma plataforma digital para a gestão colaborativa do cuidado domiciliar, visando a distribuição equilibrada de atividades com o paciente entre os membros da rede de apoio.
 
