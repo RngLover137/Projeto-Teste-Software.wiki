@@ -21,5 +21,5 @@
 
 ### HU4: Paciente
 1. **Como** paciente
-2. **Quero** passar menos tempo longe das pessoas as quais zelo
+2. **Quero** me comunicar com as pessoas as quais zelo
 3. **Para** não me sentir triste, solitário ou negligenciado.
