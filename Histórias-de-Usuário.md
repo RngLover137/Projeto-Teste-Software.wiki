@@ -23,5 +23,3 @@
 1. **Como** paciente
 2. **Quero** me comunicar facilmente com meus familiares
 3. **Para** não me sentir triste ou solitário.
-
-***
