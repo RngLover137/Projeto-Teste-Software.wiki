@@ -1,2 +1,5 @@
 ### OBJE1
-Implementar uma agenda digital compartilhada que fragmente a rotina do paciente em turnos e atividades, permitindo o engajamento dos membros da rede de apoio conforme sua disponibilidade.
+Implementar uma agenda digital compartilhada que fragmente a rotina do paciente em turnos e atividades.
+
+### OBJE2
+Garantir que as atividades com o paciente estejam sendo realizadas corretamente.
