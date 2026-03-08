@@ -14,4 +14,4 @@
 ***
 
 ### OE4: 
-* Fornecer dados que demonstrem a execução das tarefas e a assiduidade dos membros. 
+* Comprovar a assiduidade dos membros da rede de apoio com os horários e tarefas designadas. 
