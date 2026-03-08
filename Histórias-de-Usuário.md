@@ -14,7 +14,7 @@
 
 ### HU3: Administrador 
 1. **Como** administrador do grupo
-2. **Quero** receber uma notificação quando o medicamento for administrado
+2. **Quero** receber uma notificação quando um medicamento for administrado
 3. **Para** garantir a privacidade e segurança dos meus pais.
 
 
