@@ -16,3 +16,11 @@
 1. **Como** administrador do grupo
 2. **Quero** adicionar ou remover o acesso de um cuidador que não trabalha mais conosco
 3. **Para** garantir a privacidade e segurança dos meus pais.
+
+
+***
+
+### HU4: Médico
+1. **Como** médico do paciente
+2. **Quero** verificar se as atividades do paciente estão sendo feitas de maneira correta
+3. **Para** melhorar a saúde e o bem-estar do paciente.
