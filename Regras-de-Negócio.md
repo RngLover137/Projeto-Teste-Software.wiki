@@ -4,7 +4,7 @@
 ***
 
 ### RN2: Registro e Gestão de Rotina
-* O registro e gerenciamento da rotina do assistido da rede, incluindo atividades como administração de medicamentos, alimentação, consultas médicas e outras necessidades diárias, devem ser difinidos de antemão, contendo horário, responsável e status da atividade.
+* O registro e gerenciamento da rotina do assistido da rede, incluindo atividades como administração de medicamentos, alimentação, consultas médicas e outras necessidades diárias, devem ser difinidos de antemão por um especialista da saúde, contendo horário, responsável e status da atividade.
 
 ***
 
