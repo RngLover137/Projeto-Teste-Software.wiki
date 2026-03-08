@@ -20,3 +20,5 @@
 
 ### OE5: Integração com Dispositivos de Saúde
 * Integrar com dispositivos que permitam o monitoramento da saúde do paciente.
+
+***
