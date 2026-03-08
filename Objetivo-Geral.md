@@ -1,3 +1,3 @@
 ### Gestão do Cuidado Domiciliar
-* Desenvolver um sistema que auxilie a gestão de tarefas relacionadas ao cuidado domiciliar.
+* Desenvolver um sistema formal que auxilie a gestão de tarefas relacionadas ao cuidado domiciliar.
 
