@@ -9,6 +9,9 @@
 ***
 
 ### OE3: Troca de Turnos e Tarefas
-* Permitir que os membros da rede apoio consigam trocar a delegação de turnos e tarefas entre si caso seja possível.
+* Permitir que os membros da rede de apoio consigam trocar a delegação de turnos e tarefas entre si caso seja possível.
 
+***
 
+### OE4: 
+* Fornecer dados que demonstrem a execução das tarefas e a assiduidade dos membros. 
