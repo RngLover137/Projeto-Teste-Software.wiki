@@ -13,6 +13,6 @@
 ***
 
 ### HU3: Administrador 
-1. **Como** administrador do grupo
+1. **Como** administrador da agenda compartilhada
 2. **Quero** adicionar ou remover o acesso de um cuidador que não trabalha mais conosco
 3. **Para** garantir a privacidade e segurança dos meus pais.
