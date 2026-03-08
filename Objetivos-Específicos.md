@@ -14,4 +14,9 @@
 ***
 
 ### OE4: Assiduídade dos Membros da Rede de Apoio
-* Comprovar a assiduidade dos membros da rede de apoio com os horários e com as tarefas designadas. 
+* Comprovar a assiduidade dos membros da rede de apoio com os horários e com as tarefas designadas.
+
+***
+
+### OE5: Integração com Dispositivos de Saúde
+* Integrar com dispositivos que permitam o monitoramento da saúde do paciente.
