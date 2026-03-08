@@ -21,5 +21,5 @@
 
 ### HU4: Paciente
 1. **Como** paciente
-2. **Quero** me comunicar com meus familiares
+2. **Quero** me comunicar facilmente com meus familiares
 3. **Para** não me sentir triste, solitário ou negligenciado.
