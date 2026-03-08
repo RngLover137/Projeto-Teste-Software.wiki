@@ -7,7 +7,7 @@
 
 ### HU2: Cuidador Profissional
 1. **Como** um enfermeiro particular
-2. **Quero** anexar fotos do paciente no relatório diário
+2. **Quero** anexar fotos ou vídeos do paciente no relatório diário
 3. **Para** que a família acompanhe os cuidados e o estado do familiar.
 
 ***
