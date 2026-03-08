@@ -18,7 +18,7 @@
 
 ***
 
-### RN5:
+### RN5: Organização e Monitoramento do Assistido
 * Familiares e cuidadores devem ser auxiliados na organização e no monitoramento das necessidades do assistido.
 
 ***
