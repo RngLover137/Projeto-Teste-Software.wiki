@@ -1,4 +1,4 @@
-### HU1: Cuidador Familiar
+### HU1: Familiar
 1. **Como** um filho que tem compromissos diários
 2. **Quero** receber um alerta quando meu pai tomar algum remédio
 3. **Para** que eu possa focar no meu trabalho sem preocupações ou precisar ligar para confirmar.
