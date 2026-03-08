@@ -14,4 +14,4 @@
 ***
 
 ### OE4: 
-* Comprovar a assiduidade dos membros da rede de apoio com os horários e tarefas designadas. 
+* Comprovar a assiduidade dos membros da rede de apoio com os horários e com as tarefas designadas. 
