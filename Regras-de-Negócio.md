@@ -18,7 +18,7 @@
 
 ***
 
-### RN5: Monitoramento do Assistido
+### RN5: Suporte ao Familiar
 * Familiares e cuidadores devem ser auxiliados na organização e no monitoramento das necessidades do assistido.
 
 ***
