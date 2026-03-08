@@ -1,3 +1,3 @@
-### OG: Gestão do Cuidado Familiar
-* Desenvolver um sistema que gerencie o cuidado domiciliar.
+### OG: Gestão do Cuidado Domiciliar
+* Desenvolver um sistema que gerencie as atividades de cuidado domiciliar.
 
