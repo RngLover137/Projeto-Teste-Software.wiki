@@ -12,7 +12,7 @@
 
 ***
 
-### HU3: Médico
-1. **Como** médico do paciente
+### HU3: Especialista da Saúde
+1. **Como** um especialista da saúde
 2. **Quero** visualizar as tarefas e os cuidados com o paciente
 3. **Para** supervisionar a saúde e o tratamento do paciente.
