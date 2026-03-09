@@ -1,9 +1,7 @@
-## Bem vindo( a ) à wiki do SaudeUnida!
+# Bem vindo( a ) à wiki do SaudeUnida!
 
-### OG: Gestão do Cuidado Domiciliar
+## OG: Gestão do Cuidado Domiciliar
 * Desenvolver um sistema formal que auxilie a gestão de tarefas relacionadas ao cuidado domiciliar.
-
-***
 
 ### OE1: Agenda Digital Compartilhada
 * Implementar uma agenda digital compartilhada que fragmente a rotina do paciente em turnos e tarefas por turno.
