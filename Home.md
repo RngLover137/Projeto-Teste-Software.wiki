@@ -6,7 +6,7 @@ Desenvolver um sistema formal que auxilie a gestão de tarefas relacionadas ao c
 ***
 
 * ### OE1: Agenda Digital Compartilhada
-Implementar uma agenda digital compartilhada que fragmente a rotina do paciente em turnos e tarefas por turno.
+``Implementar uma agenda digital compartilhada que fragmente a rotina do paciente em turnos e tarefas por turno.
 
 ***
 
