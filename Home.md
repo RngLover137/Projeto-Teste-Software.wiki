@@ -5,10 +5,10 @@ Desenvolver um sistema formal que auxilie a gestão de tarefas relacionadas ao c
 
 ***
 
-> * ### OE1: Agenda Digital Compartilhada
+> ### OE1: Agenda Digital Compartilhada
 > Implementar uma agenda digital compartilhada que fragmente a rotina do paciente em turnos e tarefas por turno.
 
-* ### OE2: Tarefas Conforme Recomendação Médica
+> ### OE2: Tarefas Conforme Recomendação Médica
 > Garantir que as tarefas com o paciente estejam sendo realizadas conforme recomendação médica.
 
 * ### OE3: Troca de Turnos e Tarefas
