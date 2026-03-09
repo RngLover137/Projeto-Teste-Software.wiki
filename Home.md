@@ -1,4 +1,4 @@
-Bem vindo( a ) wiki do SaudeUnida !
+## Bem vindo( a ) à wiki do SaudeUnida!
 
 ### OG: Gestão do Cuidado Domiciliar
 * Desenvolver um sistema formal que auxilie a gestão de tarefas relacionadas ao cuidado domiciliar.
