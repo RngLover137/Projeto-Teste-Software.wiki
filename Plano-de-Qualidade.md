@@ -23,7 +23,9 @@ Adaptação com tables, celulares, notebooks e desktops.
 ***
 
 ### Segurança do Sistema
+Protege o sistema contra a malícia ou contra falhas do próprio sistema. 
 
 ***
 
 ### Segurança dos Stakeholders
+Protege todas as pessoas que são afetadas pelo sistema contra as ações do sistema.
