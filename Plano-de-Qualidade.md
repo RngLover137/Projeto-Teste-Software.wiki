@@ -1,12 +1,15 @@
 ### Adaptação Funcional
+Garante conjuntos de funções eficazes, completos e alinhados às expectativas dos usuários.
 
 ***
 
 ### Compatibilidade
+Permite que o sistema consiga intercambiar dados, recursos e informações de forma sustentável com dispositivos de saúde ou de monitoramento.
 
 ***
 
 ### Interatividade
+
 
 ***
 
@@ -15,6 +18,7 @@
 ***
 
 ### Flexibilidade
+Adaptação com tables, celulares, notebooks e desktops.
 
 ***
 
