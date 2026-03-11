@@ -1,5 +1,4 @@
 ## Adaptação Funcional
-## Eficiência de Performance
 ## Compatibilidade
 ## Interatividade
 ## Confiabilidade
