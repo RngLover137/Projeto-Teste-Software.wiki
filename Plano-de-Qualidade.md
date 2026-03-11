@@ -23,7 +23,7 @@ Adaptação com tables, celulares, notebooks e desktops.
 ***
 
 ### Segurança do Sistema
-Protege o sistema contra a malícia ou contra falhas do próprio sistema. 
+Protege o sistema contra a malícia e contra falhas do próprio sistema. 
 
 ***
 
