@@ -1,5 +1,5 @@
 ### Adaptação Funcional
-Garante conjuntos de funções eficazes, completos e alinhados às expectativas dos usuários.
+Garante conjuntos de funções eficazes, completos e apropriados para os usuários.
 
 ***
 
