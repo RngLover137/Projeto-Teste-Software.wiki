@@ -1,6 +1,6 @@
 ### Adaptação Funcional
-### Compatibilidade
-Integração com dispositivos de saúde.
+> ### Compatibilidade
+> Integração com dispositivos de saúde.
 ### Interatividade
 ### Confiabilidade
 ### Flexibilidade
