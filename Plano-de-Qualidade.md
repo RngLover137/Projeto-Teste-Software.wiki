@@ -4,7 +4,7 @@ Garante que o sistema contenha conjuntos de funções eficazes, completos e apro
 ***
 
 ### Compatibilidade
-Permite que o sistema consiga intercambiar dados, recursos e informações de forma sustentável com dispositivos de saúde ou de monitoramento.
+Permite que o sistema consiga intercambiar dados, recursos e informações de forma sustentável com dispositivos de saúde ou de monitoramento
 
 ***
 
