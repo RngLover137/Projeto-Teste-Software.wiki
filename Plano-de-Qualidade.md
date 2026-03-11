@@ -1,6 +1,8 @@
 ### Adaptação Funcional
 Garante que o sistema contenha conjuntos de funções eficazes, completos e apropriados aos objetivos e aos usuários.
 
+> Metodologia de Validação
+
 ***
 
 ### Compatibilidade
