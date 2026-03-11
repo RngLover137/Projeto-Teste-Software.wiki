@@ -2,9 +2,9 @@
 Garante que o sistema contenha conjuntos de funções eficazes, completos e apropriados aos objetivos e aos usuários.
 
 > Critérios de Medição
-> * Grau de Correção: o quanto um conjunto de funções ou uma função realiza o que se propõe a fazer.
-> * Grau de Adequação: o quanto um conjunto de funções ou uma função está alinhada a um ou mais objetivos.
-> * Grau de Completude: o quanto o conjunto de todas as funções satisfaz o conjunto de objetivos.
+> * Grau de Correção: a razão entre o total de funções que realizam o que propõe e o total de funções planejadas
+> * Grau de Adequação: a razão entre o total de funções que satisfazem objetivos e o total de objetivos.
+> * Grau de Completude: a razão entre o total de objetivos satisfeitos e o total de objetivos.
 
 > Metodologia de Validação
 
