@@ -28,5 +28,5 @@ Protege o sistema contra a malícia e contra falhas do próprio sistema.
 
 ***
 
-### Segurança dos Seres Vivos
+### Segurança da Vida
 Protege os seres vivos e os recursos que os afetam contra as ações do sistema.
