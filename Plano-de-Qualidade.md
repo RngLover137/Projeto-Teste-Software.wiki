@@ -19,7 +19,7 @@ Faz com que o sistema seja estruturalmente mais estável, minimizando a ocorrên
 ***
 
 ### Flexibilidade
-Adaptação da forma para lidar com outros dispositivos, como tables, celulares, notebooks e desktops, aumentando a capacidade de aplicação sob diferentes contextos operacionais.
+Adaptação da forma para lidar com outros dispositivos, como tablets, celulares, notebooks e desktops, aumentando a capacidade de aplicação sob diferentes contextos operacionais.
 
 ***
 
