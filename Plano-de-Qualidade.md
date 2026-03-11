@@ -9,7 +9,7 @@ Permite que o sistema consiga intercambiar dados, recursos e informações de fo
 ***
 
 ### Interatividade
-
+Torna o sistema fácil de ser utilizado por diferentes perfis de usuários, os protege de decisões próprias ou do sistema que resultam em erros e os invitam a utilizar a aplicação por meio de um design convidativo e que garante o reconhecimento apropriado do que sistema é ou faz.
 
 ***
 
