@@ -1,8 +1,8 @@
 ### Adaptação Funcional
 Garante que o sistema contenha conjuntos de funções eficazes, completos e apropriados aos objetivos e aos usuários.
 
-> Critérios
-> * Grau de Correção: o quanto um conjunto de funções ou uma função realiza o que se propõe a fazer e de forma correta.
+> Critérios de Medição
+> * Grau de Correção: o quanto um conjunto de funções ou uma função realiza o que se propõe a fazer.
 > * Grau de Adequação: o quanto um conjunto de funções ou uma função está alinhada a um ou mais objetivos.
 > * Grau de Completude: o quanto o conjunto de todas as funções satisfaz o conjunto de objetivos.
 
@@ -12,6 +12,10 @@ Garante que o sistema contenha conjuntos de funções eficazes, completos e apro
 
 ### Compatibilidade
 Permite que o sistema consiga intercambiar dados, recursos e informações de forma sustentável com dispositivos de saúde ou de monitoramento.
+
+> Critérios de Medição
+> * Grau de Coexistência -
+> * Grau de Interoperabilidade - 
 
 > Metodologia de Validação: 
 
