@@ -9,7 +9,7 @@ Permite que o sistema consiga intercambiar dados, recursos e informações de fo
 ***
 
 ### Interatividade
-Torna o sistema fácil, reconhecível, convidativo para os diferentes perfis de usuários.
+Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de usuários.
 
 ***
 
