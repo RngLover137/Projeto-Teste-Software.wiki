@@ -3,7 +3,6 @@
 ***
 
 ### Compatibilidade
-Integração com dispositivos de saúde.
 
 ***
 
