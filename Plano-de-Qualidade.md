@@ -1,6 +1,11 @@
 ### Adaptação Funcional
 Garante que o sistema contenha conjuntos de funções eficazes, completos e apropriados aos objetivos e aos usuários.
 
+> Critérios:
+> * Grau de Correção
+> * Grau de Adequação
+> * Grau de Completude
+
 > Metodologia de Validação: 
 
 ***
