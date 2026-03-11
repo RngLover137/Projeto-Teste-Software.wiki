@@ -14,6 +14,7 @@ Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de
 ***
 
 ### Confiabilidade
+Faz com que o sistema seja estruturalmente mais estável, minimizando a ocorrência e o impacto de falhas sobre as operações do sistema e sobre a recuperabilidade de dados e estados. 
 
 ***
 
