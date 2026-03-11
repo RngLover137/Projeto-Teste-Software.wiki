@@ -29,4 +29,4 @@ Protege o sistema contra a malícia e contra falhas do próprio sistema.
 ***
 
 ### Segurança dos Stakeholders
-Protege todas as pessoas que são afetadas pelo sistema contra as ações do sistema, sejam por riscos a saúde ou a vida da pessoa ou aos recursos que a afetam.
+Protege todas as pessoas que são afetadas pelo sistema contra as ações do sistema, sejam por riscos ou danos à saúde ou à vida da pessoa ou aos recursos que a afetam.
