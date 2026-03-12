@@ -25,14 +25,14 @@ Permite que o sistema consiga intercambiar dados, recursos e informações de fo
 Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de usuários.
 
 > Critérios de Medição
-> * Grau de Engajamento:
-> * Grau de Inclusividade:
-> * Grau de Assistência ao Usuário:
-> * Grau de Aprendizagem:
-> * Grau de Auto-Descrição:
-> * Grau de Apropriação:
-> * Grau de Operação:
-> * Grau de Proteção ao Usuário contra Erros:
+> * Grau de Engajamento: a média ponderada em relação a avaliação geral por parte dos usuários
+> * Grau de Inclusividade: a média ponderada em relação as avaliações de inclusividade por parte dos usuários
+> * Grau de Assistência ao Usuário: a média ponderada em relação as avaliações de assistência por parte dos usuários
+> * Grau de Aprendizagem: a média ponderada em relação as avaliações de aprendizagem por parte dos usuários
+> * Grau de Auto-Descrição: a razão entre o total de funções descritas e o total de funções 
+> * Grau de Apropriação: a média ponderada em relação as avaliações de apropriação por parte dos usuários
+> * Grau de Operação: a média ponderada em relação as avaliações de operabilidade por parte dos usuários
+> * Grau de Proteção ao Usuário contra Erros: a média ponderada em relação as avaliações de proteção por parte dos usuários
 
 > Metodologia de Validação: 
 
