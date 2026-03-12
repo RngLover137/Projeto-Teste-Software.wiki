@@ -24,6 +24,16 @@ Permite que o sistema consiga intercambiar dados, recursos e informações de fo
 ### Interatividade
 Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de usuários.
 
+> Critérios de Medição
+> * Grau de Engajamento:
+> * Grau de Inclusividade:
+> * Grau de Assistência ao Usuário:
+> * Grau de Aprendizagem:
+> * Grau de Auto-Descrição:
+> * Grau de Apropriação:
+> * Grau de Operação:
+> * Grau de Proteção ao Usuário contra Erros:
+
 > Metodologia de Validação: 
 
 ***
