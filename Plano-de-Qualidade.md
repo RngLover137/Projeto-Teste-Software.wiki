@@ -14,7 +14,7 @@ Garante que o sistema contenha conjuntos de funções eficazes, completos e apro
 Permite que o sistema consiga intercambiar dados, recursos e informações de forma sustentável com dispositivos de saúde ou de monitoramento.
 
 > Critérios de Medição
-> * Grau de Coexistência: a média harmônica entre as porcentagens de disponibilidade (folga) resultantes dos recursos sobre condições de estresse.
+> * Grau de Coexistência: a média harmônica entre as taxas de disponibilidade resultantes dos recursos sobre condições de estresse.
 > * Grau de Interoperabilidade: a razão entre o total de entidades compartilhadas e o total de entidades.
 
 > Metodologia de Validação: 
