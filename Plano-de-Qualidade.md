@@ -1,7 +1,7 @@
 # 1. Adaptação Funcional
 Garante que o sistema contenha conjuntos de funções eficazes, completos e apropriados aos objetivos e aos usuários.
 
-## Critérios de Medição
+> ## Critérios de Medição
 
 > ### • Grau de Correção
 > A razão entre o total de funções conformes e o total de funções
