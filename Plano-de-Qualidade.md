@@ -85,7 +85,7 @@ Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de
 
 ***
 
-# 3. Confiabilidade
+# 4. Confiabilidade
 Faz com que o sistema seja estruturalmente mais estável, minimizando a ocorrência e o impacto de falhas sobre as operações do sistema e sobre a recuperabilidade de dados e estados
 
 > ## Critérios de Medição
@@ -108,7 +108,7 @@ Faz com que o sistema seja estruturalmente mais estável, minimizando a ocorrên
 
 ***
 
-# 4. Flexibilidade
+# 5. Flexibilidade
 Adaptação da forma para lidar com outros dispositivos, como tablets, celulares, notebooks e desktops, aumentando a capacidade de aplicação sob diferentes contextos operacionais
 
 > ## Critérios de Medição
@@ -125,10 +125,10 @@ Adaptação da forma para lidar com outros dispositivos, como tablets, celulares
 
 ***
 
-# 5. Segurança do Sistema
+# 6. Segurança do Sistema
 Protege o sistema contra a malícia e contra falhas do próprio sistema
 
 ***
 
-# 6. Segurança da Vida
+# 7. Segurança da Vida
 Protege os seres vivos e os recursos que os afetam contra as ações do sistema
