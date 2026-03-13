@@ -3,13 +3,14 @@ Garante que o sistema contenha conjuntos de funções eficazes, completos e apro
 
 ### Critérios de Medição
 
-##### Medida de Correção
+#### Medida de Correção
 A razão entre o total de funções conformes e o total de funções
 
 > ##### Metodologia
+
 > Mapeamento e classificação de cada função como "conforme" (se realiza 100% do proposto), ou não conforme (se apresenta falhas ou comportamento inesperado).
 
-##### Medida de Adequação 
+#### Medida de Adequação 
 razão entre o total de funções satisfatórias e o total de funções
 
 > ##### Metodologia
