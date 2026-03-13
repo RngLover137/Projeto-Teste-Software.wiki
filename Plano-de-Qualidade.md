@@ -48,25 +48,25 @@ Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de
 > A média ponderada em relação a avaliação geral por parte dos usuários
 
 > ### • Grau de Inclusividade
-> A média ponderada em relação as avaliações de inclusividade por parte dos usuários
+> A média ponderada em relação as avaliações de inclusividade feitas por usuários em diferentes contextos sociais.
  
 > ### • Grau de Assistência
-> A média ponderada em relação as avaliações de assistência por parte dos usuários
+> A média ponderada em relação as avaliações de assistência feitas por usuários com diferentes níveis de cognição.
 
 > ### • Grau de Aprendizagem
-> A média ponderada em relação as avaliações de aprendizagem por parte dos usuários
+> A razão entre a média de tentativas concluídas sem ajuda e a média total de tentativas feitas pelos usuários.
 
 > ### • Grau de Auto-Descrição
-> A razão entre o total de funções auto-explicativas e o total de funções
+> A razão entre o total de operações auto-explicativas e o total de operações.
  
 > ### • Grau de Apropriação 
-> A média ponderada em relação as avaliações de apropriação por parte dos usuários
+> A média ponderada em relação as avaliações de apropriação feitas por usuários com diferentes perfis.
 
 > ### • Grau de Operação
-> A média ponderada em relação as avaliações de operabilidade por parte dos usuários
+> O tempo médio que os usuários levam para realizar uma operação.
 
 > ### • Grau de Proteção contra Erros 
-> A média ponderada em relação as avaliações de proteção por parte dos usuários
+> A razão entre o total de operações reversíveis e o total de operações.
 
 ***
 
