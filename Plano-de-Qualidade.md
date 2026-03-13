@@ -11,9 +11,9 @@
 >
 > ***
 >
-> ### Grau de Adequação 
-> razão entre o total de funções satisfatórias e o total de funções
->
+>> ### Grau de Adequação 
+>> razão entre o total de funções satisfatórias e o total de funções
+>>
 >> #### Metodologia
 >> Mapeamento e classificação de cada função como "satisfatória" (se satisfaz ou apoia algum requisito), ou não satisfatória.
 
