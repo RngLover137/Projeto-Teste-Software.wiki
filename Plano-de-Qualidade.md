@@ -39,7 +39,11 @@ Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de
 ***
 
 ### Confiabilidade
-Faz com que o sistema seja estruturalmente mais estável, minimizando a ocorrência e o impacto de falhas sobre as operações do sistema e sobre a recuperabilidade de dados e estados. 
+Faz com que o sistema seja estruturalmente mais estável, minimizando a ocorrência e o impacto de falhas sobre as operações do sistema e sobre a recuperabilidade de dados e estados.
+> Grau de Infalibilidade: a razão entre o total de falhas resolvidas e o total de falhas encontradas
+> Grau de Disponibilidade: a razão entre o total de tempo em atividade e o total de tempo em atividade planejado
+> Grau de Tolerância: a razão entre o total de falhas não-críticas e o total de falhas encontradas
+> Grau de Recuperabilidade: a razão entre o total de falhas com sucesso na recuperação e o total de falhas encontradas
 
 > Metodologia de Validação: 
 
