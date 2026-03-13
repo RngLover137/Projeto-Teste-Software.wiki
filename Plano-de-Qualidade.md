@@ -2,7 +2,7 @@
 Garante que o sistema contenha conjuntos de funções eficazes, completos e apropriados aos objetivos e aos usuários.
 
 > ## Critérios de Medição
-
+>
 > ### 1. Grau de Correção
 > A razão entre o total de funções conformes e o total de funções
 > #### Metodologia
