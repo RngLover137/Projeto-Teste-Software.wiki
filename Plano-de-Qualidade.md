@@ -29,7 +29,7 @@ Permite que o sistema consiga intercambiar dados, recursos e informações de fo
 > A média harmônica entre as taxas de disponibilidade resultantes dos recursos sobre condições de estresse
 >
 > #### Metodologia 
-> Usar ferramentas de medição de consumo de recursos (ex.: gerenciador de tarefas) aplicadas ao sistema utilizando o máximo de funções, parâmetros e valores em determinado ambiente de hardware. Cada taxa de disponibilidade de recurso pode ser adquirida subtraindo a quantidade total do recurso pela quantidade em consumo pelo sistema.
+> Aplicação de ferramentas de medição de consumo de recursos (ex.: gerenciador de tarefas) sobre o sistema operando ao máximo em funções, parâmetros e valores em determinado ambiente de hardware. Cada taxa de disponibilidade de recurso pode ser adquirida subtraindo a quantidade total do recurso pela quantidade em consumo pelo sistema e dividindo pela quantidade total do recurso.
 
 > ### • Grau de Interoperabilidade 
 > A razão entre o total de entidades compartilhadas e o total de entidades
@@ -45,22 +45,25 @@ Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de
 > ## Critérios de Medição
 
 > ### • Grau de Engajamento
-> A média ponderada em relação a avaliação geral por parte dos usuários
+> A média ponderada sobre a avaliação geral do sistema por parte dos usuários
 >
 > #### Metodologia
+> Aplicação de formu
 
 > ### • Grau de Inclusividade
-> A média ponderada em relação as avaliações de inclusividade feitas por usuários em diferentes contextos sociais.
+> A média ponderada sobre as avaliações de inclusividade feitas por usuários em diferentes contextos sociais.
 >
 > #### Metodologia
+> 
 
 > ### • Grau de Assistência
-> A média ponderada em relação as avaliações de assistência feitas por usuários com diferentes níveis de cognição.
+> A média ponderada sobre as avaliações de assistência feitas por usuários com diferentes níveis de cognição.
 > #### Metodologia
 
 > ### • Grau de Aprendizagem
 > A razão entre a média de tentativas concluídas sem ajuda e a média total de tentativas feitas pelos usuários.
 > #### Metodologia
+> 
 
 > ### • Grau de Auto-Descrição
 > A razão entre o total de operações auto-explicativas e o total de operações.
