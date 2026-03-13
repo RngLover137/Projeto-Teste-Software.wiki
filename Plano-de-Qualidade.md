@@ -5,10 +5,10 @@ Garante que o sistema contenha conjuntos de funções eficazes, completos e apro
 
 #### 1. Correção 
 
-> * ##### Medida
+> ##### Medida
 > A razão entre o total de funções conformes e o total de funções
-
-> * ##### Metodologia
+>
+> ##### Metodologia
 > Mapeamento e classificação de cada função como "conforme" (se realiza 100% do proposto), ou não conforme (se apresenta falhas ou comportamento inesperado).
 
 #### 2. Grau de Adequação (razão entre o total de funções satisfatórias e o total de funções)
