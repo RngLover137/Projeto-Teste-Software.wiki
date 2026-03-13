@@ -119,9 +119,9 @@ Adaptação da forma para lidar com outros dispositivos, como tablets, celulares
 > Mapear sistemas que ofereçam um conjunto de operações semelhantes.
 
 > ### • Grau de Adaptabilidade
-> O valor 1 subtraído pela razão entre o valor 1 e o total de produtos compatíveis
+> O total de produtos compatíveis
 > #### Metodologia
-> Mapear produtos capazes de integrar o sistema com grau de coexistência maior que ou igual a 50%
+> Mapear produtos capazes de integrar adequadamente o sistema e suas funções.
 
 ***
 
