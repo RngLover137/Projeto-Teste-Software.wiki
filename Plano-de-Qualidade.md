@@ -8,9 +8,9 @@
 >>
 >> #### Metodologia
 >> Mapeamento e classificação de cada função como "conforme" (se realiza 100% do proposto), ou não conforme (se apresenta falhas ou comportamento inesperado).
->
-> ***
->
+>>
+>> ***
+>>
 >> ### Grau de Adequação 
 >> razão entre o total de funções satisfatórias e o total de funções
 >>
