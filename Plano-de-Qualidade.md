@@ -25,13 +25,13 @@ Permite que o sistema consiga intercambiar dados, recursos e informações de fo
 
 ## Critérios de Medição
 
-> ### Grau de Coexistência 
+> ### • Grau de Coexistência 
 > A média harmônica entre as taxas de disponibilidade resultantes dos recursos sobre condições de estresse
 >
 > #### Metodologia 
 > Usar ferramentas de medição de consumo de recursos (ex.: gerenciador de tarefas) aplicadas ao sistema utilizando o máximo de funções, parâmetros e valores em determinado ambiente de hardware. Cada taxa de disponibilidade de recurso pode ser adquirida subtraindo a quantidade total do recurso pela quantidade em consumo pelo sistema.
 
-> ### Grau de Interoperabilidade 
+> ### • Grau de Interoperabilidade 
 > A razão entre o total de entidades compartilhadas e o total de entidades
 >
 > #### Metodologia
@@ -44,28 +44,28 @@ Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de
 
 ## Critérios de Medição
 
-> ### 1. Grau de Engajamento
+> ### • Grau de Engajamento
 > A média ponderada em relação a avaliação geral por parte dos usuários
 
-> ### 2. Grau de Inclusividade
+> ### • Grau de Inclusividade
 > A média ponderada em relação as avaliações de inclusividade por parte dos usuários
  
-> ### 3. Grau de Assistência
+> ### • Grau de Assistência
 > A média ponderada em relação as avaliações de assistência por parte dos usuários
 
-> ### 4. Grau de Aprendizagem
+> ### • Grau de Aprendizagem
 > A média ponderada em relação as avaliações de aprendizagem por parte dos usuários
 
-> ### 5. Grau de Auto-Descrição
+> ### • Grau de Auto-Descrição
 > A razão entre o total de funções auto-explicativas e o total de funções
  
-> ### 6. Grau de Apropriação 
+> ### • Grau de Apropriação 
 > A média ponderada em relação as avaliações de apropriação por parte dos usuários
 
-> ### 7. Grau de Operação
+> ### • Grau de Operação
 > A média ponderada em relação as avaliações de operabilidade por parte dos usuários
 
-> ### 8. Grau de Proteção contra Erros 
+> ### • Grau de Proteção contra Erros 
 > A média ponderada em relação as avaliações de proteção por parte dos usuários
 
 ***
@@ -75,16 +75,16 @@ Faz com que o sistema seja estruturalmente mais estável, minimizando a ocorrên
 
 ## Critérios de Medição
 
-> ### 1. Grau de Infalibilidade
+> ### • Grau de Infalibilidade
 > A razão entre o total de falhas resolvidas e o total de falhas encontradas
 
-> ### 2. Grau de Disponibilidade
+> ### • Grau de Disponibilidade
 > A razão entre o total de tempo em atividade e o total de tempo em atividade planejado
 
-> ### 3. Grau de Tolerância
+> ### • Grau de Tolerância
 > A razão entre o total de falhas não-críticas e o total de falhas encontradas
 
-> ### 4. Grau de Recuperabilidade
+> ### • Grau de Recuperabilidade
 > A razão entre o total de falhas com sucesso na recuperação e o total de falhas encontradas
 
 ***
@@ -94,7 +94,7 @@ Adaptação da forma para lidar com outros dispositivos, como tablets, celulares
 
 ## Critérios de Medição
 
-> ### 1. Grau de Substituição
+> ### • Grau de Substituição
 > O valor 1 subtraído pela razão entre o valor 1 e o total de aplicação semelhantes.
 
 ***
