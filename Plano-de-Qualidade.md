@@ -1,19 +1,19 @@
-# Adaptação Funcional
+# 1. Adaptação Funcional
 Garante que o sistema contenha conjuntos de funções eficazes, completos e apropriados aos objetivos e aos usuários.
 
-## Critérios de Medição
+## 1.1. Critérios de Medição
 
-> ### 1. Grau de Correção
+> ### 1.1.1 Grau de Correção
 > A razão entre o total de funções conformes e o total de funções
 > #### Metodologia
 > Mapear e classificar cada função como "conforme" (se realiza 100% do proposto), ou não conforme (se apresenta falhas ou comportamento inesperado).
 
-> ### 2. Grau de Adequação 
+> ### 1.1.2. Grau de Adequação 
 > A razão entre o total de funções satisfatórias e o total de funções
 > #### Metodologia
 > Mapear e classificar cada função como "satisfatória" (se satisfaz ou apoia algum requisito), ou não satisfatória.
 
-> ### 3. Grau de Completude 
+> ### 1.1.3. Grau de Completude 
 > A razão entre o total de requisitos satisfeitos e o total de requisitos
 > #### Metodologia
 > Mapear e classificar cada requisito como "satisfeito" (se foi implementado com êxito), ou "não satisfeito".
