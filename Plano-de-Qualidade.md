@@ -46,27 +46,37 @@ Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de
 
 > ### • Grau de Engajamento
 > A média ponderada em relação a avaliação geral por parte dos usuários
+>
+> #### Metodologia
 
 > ### • Grau de Inclusividade
 > A média ponderada em relação as avaliações de inclusividade feitas por usuários em diferentes contextos sociais.
- 
+>
+> #### Metodologia
+
 > ### • Grau de Assistência
 > A média ponderada em relação as avaliações de assistência feitas por usuários com diferentes níveis de cognição.
+> #### Metodologia
 
 > ### • Grau de Aprendizagem
 > A razão entre a média de tentativas concluídas sem ajuda e a média total de tentativas feitas pelos usuários.
+> #### Metodologia
 
 > ### • Grau de Auto-Descrição
 > A razão entre o total de operações auto-explicativas e o total de operações.
+> #### Metodologia
  
 > ### • Grau de Apropriação 
 > A média ponderada em relação as avaliações de apropriação feitas por usuários com diferentes perfis.
+> #### Metodologia
 
 > ### • Grau de Operação
 > O tempo médio que os usuários levam para realizar uma operação.
+> #### Metodologia
 
 > ### • Grau de Proteção contra Erros 
 > A razão entre o total de operações reversíveis e o total de operações.
+> #### Metodologia
 
 ***
 
@@ -77,15 +87,19 @@ Faz com que o sistema seja estruturalmente mais estável, minimizando a ocorrên
 
 > ### • Grau de Infalibilidade
 > A razão entre o total de falhas resolvidas e o total de falhas encontradas
+> #### Metodologia
 
 > ### • Grau de Disponibilidade
 > A razão entre o total de tempo em atividade e o total de tempo em atividade planejado
+> #### Metodologia
 
 > ### • Grau de Tolerância
 > A razão entre o total de falhas não-críticas e o total de falhas encontradas
+> #### Metodologia
 
 > ### • Grau de Recuperabilidade
 > A razão entre o total de falhas com sucesso na recuperação e o total de falhas encontradas
+> #### Metodologia
 
 ***
 
@@ -96,13 +110,14 @@ Adaptação da forma para lidar com outros dispositivos, como tablets, celulares
 
 > ### • Grau de Substituição
 > O valor 1 subtraído pela razão entre o valor 1 e o total de aplicação semelhantes.
+> #### Metodologia
 
 ***
 
-# Segurança do Sistema
+# 5. Segurança do Sistema
 Protege o sistema contra a malícia e contra falhas do próprio sistema.
 
 ***
 
-# Segurança da Vida
+# 6. Segurança da Vida
 Protege os seres vivos e os recursos que os afetam contra as ações do sistema.
