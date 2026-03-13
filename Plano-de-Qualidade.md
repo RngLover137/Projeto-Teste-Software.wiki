@@ -3,30 +3,34 @@ Garante que o sistema contenha conjuntos de funções eficazes, completos e apro
 
 ## Critérios de Medição
 
-### Medida de Correção
+### Grau de Correção
 A razão entre o total de funções conformes e o total de funções
 
 > #### Metodologia
 > Mapeamento e classificação de cada função como "conforme" (se realiza 100% do proposto), ou não conforme (se apresenta falhas ou comportamento inesperado).
 
-#### Medida de Adequação 
+### Grau de Adequação 
 razão entre o total de funções satisfatórias e o total de funções
 
-> ##### Metodologia
-> mapeamento e classificação de cada função como "satisfatória" (se satisfaz ou apoia algum requisito), ou não satisfatória.
+> #### Metodologia
+> Mapeamento e classificação de cada função como "satisfatória" (se satisfaz ou apoia algum requisito), ou não satisfatória.
 
-#### 3. Grau de Completude (razão entre o total de requisitos satisfeitos e o total de requisitos)
-* mapeamento e classificação de cada requisito como "satisfeito" (se foi implementado com êxito), ou "não satisfeito".
+### Grau de Completude (razão entre o total de requisitos satisfeitos e o total de requisitos)
+
+> #### Metodologia
+> Mapeamento e classificação de cada requisito como "satisfeito" (se foi implementado com êxito), ou "não satisfeito".
 
 ***
 
-## Compatibilidade
+# Compatibilidade
 Permite que o sistema consiga intercambiar dados, recursos e informações de forma sustentável com dispositivos de saúde ou de monitoramento.
 
-> ### Critérios de Medição
+> ## Critérios de Medição
 
-> 1. Grau de Coexistência (média harmônica entre as taxas de disponibilidade resultantes dos recursos sobre condições de estresse)
-> * uso de ferramentas de medição de consumo de recursos (ex.: gerenciador de tarefas) aplicadas ao sistema utilizando o máximo de funções, parâmetros e valores em determinado ambiente de hardware. Cada taxa de disponibilidade de recurso pode ser adquirida subtraindo a quantidade total do recurso pela quantidade em consumo pelo sistema.
+### Grau de Coexistência 
+A média harmônica entre as taxas de disponibilidade resultantes dos recursos sobre condições de estresse)
+> #### Metodologia 
+> Uso de ferramentas de medição de consumo de recursos (ex.: gerenciador de tarefas) aplicadas ao sistema utilizando o máximo de funções, parâmetros e valores em determinado ambiente de hardware. Cada taxa de disponibilidade de recurso pode ser adquirida subtraindo a quantidade total do recurso pela quantidade em consumo pelo sistema.
 
 > 2. Grau de Interoperabilidade (razão entre o total de entidades compartilhadas e o total de entidades)
 > * mapeamento e classificação de cada entidade do sistema como "compartilhada" (se compartilha dados com outros sistemas), ou "não compartilhada".
