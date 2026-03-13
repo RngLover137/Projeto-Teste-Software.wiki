@@ -3,9 +3,7 @@ Garante que o sistema contenha conjuntos de funções eficazes, completos e apro
 
 ### Critérios de Medição
 
-> #### 1. Correção 
->
-> ##### Medida
+> ##### Medida de Correção
 > A razão entre o total de funções conformes e o total de funções
 >
 > ##### Metodologia
