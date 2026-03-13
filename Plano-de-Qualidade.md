@@ -1,27 +1,27 @@
 # 1. Adaptação Funcional
-Garante que o sistema contenha conjuntos de funções eficazes, completos e apropriados aos objetivos e aos usuários.
+Garante que o sistema contenha conjuntos de funções eficazes, completos e apropriados aos objetivos e aos usuários
 
 > ## Critérios de Medição
 
 > ### • Grau de Correção
 > A razão entre o total de funções conformes e o total de funções
 > #### Metodologia
-> Mapear e classificar cada função como "conforme" (se realiza 100% do proposto), ou não conforme (se apresenta falhas ou comportamento inesperado).
+> Mapear e classificar cada função como "conforme" (se realiza 100% do proposto), ou não conforme (se apresenta falhas ou comportamento inesperado)
 
 > ### • Grau de Adequação 
 > A razão entre o total de funções satisfatórias e o total de funções
 > #### Metodologia
-> Mapear e classificar cada função como "satisfatória" (se satisfaz ou apoia algum requisito), ou não satisfatória.
+> Mapear e classificar cada função como "satisfatória" (se satisfaz ou apoia algum requisito), ou não satisfatória
 
 > ### • Grau de Completude 
 > A razão entre o total de requisitos satisfeitos e o total de requisitos
 > #### Metodologia
-> Mapear e classificar cada requisito como "satisfeito" (se foi implementado com êxito), ou "não satisfeito".
+> Mapear e classificar cada requisito como "satisfeito" (se foi implementado com êxito), ou "não satisfeito"
 
 ***
 
 # 2. Compatibilidade
-Permite que o sistema consiga intercambiar dados, recursos e informações de forma sustentável com dispositivos de saúde ou de monitoramento.
+Permite que o sistema consiga intercambiar dados, recursos e informações de forma sustentável com dispositivos de saúde ou de monitoramento
 
 > ## Critérios de Medição
 
@@ -29,62 +29,61 @@ Permite que o sistema consiga intercambiar dados, recursos e informações de fo
 > A média harmônica entre as taxas de disponibilidade resultantes dos recursos sobre condições de estresse
 >
 > #### Metodologia 
-> Aplicação de ferramentas de medição de consumo de recursos (ex.: gerenciador de tarefas) sobre o sistema operando ao máximo em funções, parâmetros e valores em determinado ambiente de hardware. Cada taxa de disponibilidade de recurso pode ser adquirida subtraindo a quantidade total do recurso pela quantidade em consumo pelo sistema e dividindo pela quantidade total do recurso.
+> Aplicação de ferramentas de medição de consumo de recursos (ex.: gerenciador de tarefas) sobre o sistema operando ao máximo em funções, parâmetros e valores em determinado ambiente de hardware. Cada taxa de disponibilidade de recurso pode ser adquirida subtraindo a quantidade total do recurso pela quantidade em consumo pelo sistema e dividindo pela quantidade total do recurso
 
 > ### • Grau de Interoperabilidade 
 > A razão entre o total de entidades compartilhadas e o total de entidades
 >
 > #### Metodologia
-> Mapear e classificar cada entidade do sistema como "compartilhada" (se compartilha dados com outros sistemas), ou "não compartilhada".
+> Mapear e classificar cada entidade do sistema como "compartilhada" (se compartilha dados com outros sistemas), ou "não compartilhada"
 
 ***
 
 # 3. Interatividade
-Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de usuários.
+Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de usuários
 
 > ## Critérios de Medição
 
 > ### • Grau de Engajamento
 > A média ponderada sobre a avaliação geral do sistema por parte dos usuários
->
 > #### Metodologia
-> Aplicação de formu
+> Aplicação de questionários de avaliação
 
 > ### • Grau de Inclusividade
-> A média ponderada sobre as avaliações de inclusividade feitas por usuários em diferentes contextos sociais.
->
+> A média ponderada sobre as avaliações de inclusividade feitas por usuários em diferentes contextos sociais
 > #### Metodologia
-> 
+> Aplicação de questionários de avaliação
 
 > ### • Grau de Assistência
-> A média ponderada sobre as avaliações de assistência feitas por usuários com diferentes níveis de cognição.
+> A média ponderada sobre as avaliações de assistência feitas por usuários com diferentes níveis de cognição
 > #### Metodologia
+> Aplicação de questionários de avaliação
 
 > ### • Grau de Aprendizagem
-> A razão entre a média de tentativas concluídas sem ajuda e a média total de tentativas feitas pelos usuários.
+> A média ponderada sobre as médias das notas de avaliação do nível de aprendizagem de cada operação do sistema
 > #### Metodologia
-> 
+> Aplicação de questionários de avaliação
 
 > ### • Grau de Auto-Descrição
-> A razão entre o total de operações auto-explicativas e o total de operações.
+> A razão entre o total de operações auto-explicativas e o total de operações
 > #### Metodologia
  
 > ### • Grau de Apropriação 
-> A média ponderada em relação as avaliações de apropriação feitas por usuários com diferentes perfis.
+> A média ponderada em relação as avaliações de apropriação feitas por usuários com diferentes perfis
 > #### Metodologia
 
 > ### • Grau de Operação
-> O tempo médio que os usuários levam para realizar uma operação.
+> O tempo médio que os usuários levam para realizar uma operação
 > #### Metodologia
 
 > ### • Grau de Proteção contra Erros 
-> A razão entre o total de operações reversíveis e o total de operações.
+> A razão entre o total de operações reversíveis e o total de operações
 > #### Metodologia
 
 ***
 
 # 3. Confiabilidade
-Faz com que o sistema seja estruturalmente mais estável, minimizando a ocorrência e o impacto de falhas sobre as operações do sistema e sobre a recuperabilidade de dados e estados.
+Faz com que o sistema seja estruturalmente mais estável, minimizando a ocorrência e o impacto de falhas sobre as operações do sistema e sobre a recuperabilidade de dados e estados
 
 > ## Critérios de Medição
 
@@ -107,20 +106,20 @@ Faz com que o sistema seja estruturalmente mais estável, minimizando a ocorrên
 ***
 
 # 4. Flexibilidade
-Adaptação da forma para lidar com outros dispositivos, como tablets, celulares, notebooks e desktops, aumentando a capacidade de aplicação sob diferentes contextos operacionais.
+Adaptação da forma para lidar com outros dispositivos, como tablets, celulares, notebooks e desktops, aumentando a capacidade de aplicação sob diferentes contextos operacionais
 
 > ## Critérios de Medição
 
 > ### • Grau de Substituição
-> O valor 1 subtraído pela razão entre o valor 1 e o total de aplicação semelhantes.
+> O valor 1 subtraído pela razão entre o valor 1 e o total de aplicação semelhantes
 > #### Metodologia
 
 ***
 
 # 5. Segurança do Sistema
-Protege o sistema contra a malícia e contra falhas do próprio sistema.
+Protege o sistema contra a malícia e contra falhas do próprio sistema
 
 ***
 
 # 6. Segurança da Vida
-Protege os seres vivos e os recursos que os afetam contra as ações do sistema.
+Protege os seres vivos e os recursos que os afetam contra as ações do sistema
