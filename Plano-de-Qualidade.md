@@ -1,24 +1,25 @@
 # Adaptação Funcional
 Garante que o sistema contenha conjuntos de funções eficazes, completos e apropriados aos objetivos e aos usuários.
 
-## Critérios de Medição
+> ## Critérios de Medição
 
 > ### Grau de Correção
 > A razão entre o total de funções conformes e o total de funções
 >
 > #### Metodologia
-> Mapeamento e classificação de cada função como "conforme" (se realiza 100% do proposto), ou não conforme (se apresenta falhas ou comportamento inesperado).
+> Mapear e classificar cada função como "conforme" (se realiza 100% do proposto), ou não conforme (se apresenta falhas ou comportamento inesperado).
 
 > ### Grau de Adequação 
-> razão entre o total de funções satisfatórias e o total de funções
+> A razão entre o total de funções satisfatórias e o total de funções
 >
 > #### Metodologia
-> Mapeamento e classificação de cada função como "satisfatória" (se satisfaz ou apoia algum requisito), ou não satisfatória.
+> Mapear e classificar cada função como "satisfatória" (se satisfaz ou apoia algum requisito), ou não satisfatória.
 
-### Grau de Completude (razão entre o total de requisitos satisfeitos e o total de requisitos)
+> ### Grau de Completude 
+> A razão entre o total de requisitos satisfeitos e o total de requisitos
 
 > #### Metodologia
-> Mapeamento e classificação de cada requisito como "satisfeito" (se foi implementado com êxito), ou "não satisfeito".
+> Mapear e classificar cada requisito como "satisfeito" (se foi implementado com êxito), ou "não satisfeito".
 
 ***
 
@@ -27,13 +28,17 @@ Permite que o sistema consiga intercambiar dados, recursos e informações de fo
 
 > ## Critérios de Medição
 
-### Grau de Coexistência 
-A média harmônica entre as taxas de disponibilidade resultantes dos recursos sobre condições de estresse)
+> ### Grau de Coexistência 
+> A média harmônica entre as taxas de disponibilidade resultantes dos recursos sobre condições de estresse
+>
 > #### Metodologia 
-> Uso de ferramentas de medição de consumo de recursos (ex.: gerenciador de tarefas) aplicadas ao sistema utilizando o máximo de funções, parâmetros e valores em determinado ambiente de hardware. Cada taxa de disponibilidade de recurso pode ser adquirida subtraindo a quantidade total do recurso pela quantidade em consumo pelo sistema.
+> Usar ferramentas de medição de consumo de recursos (ex.: gerenciador de tarefas) aplicadas ao sistema utilizando o máximo de funções, parâmetros e valores em determinado ambiente de hardware. Cada taxa de disponibilidade de recurso pode ser adquirida subtraindo a quantidade total do recurso pela quantidade em consumo pelo sistema.
 
-> 2. Grau de Interoperabilidade (razão entre o total de entidades compartilhadas e o total de entidades)
-> * mapeamento e classificação de cada entidade do sistema como "compartilhada" (se compartilha dados com outros sistemas), ou "não compartilhada".
+> Grau de Interoperabilidade 
+> A razão entre o total de entidades compartilhadas e o total de entidades
+>
+> #### Metodologia
+> Mapear e classificar cada entidade do sistema como "compartilhada" (se compartilha dados com outros sistemas), ou "não compartilhada".
 
 ***
 
