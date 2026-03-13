@@ -5,8 +5,10 @@ Garante que o sistema contenha conjuntos de funções eficazes, completos e apro
 > 1. Grau de Correção: a razão entre o total de funções que realizam o que propõe e o total de funções.
 > * Metodologia: 
 
+
 > 2. Grau de Adequação: a razão entre o total de funções que satisfazem objetivos e o total de funções.
 > * Metodologia:
+
 
 > 3. Grau de Completude: a razão entre o total de objetivos satisfeitos e o total de objetivos.
 > * Metodologia:
