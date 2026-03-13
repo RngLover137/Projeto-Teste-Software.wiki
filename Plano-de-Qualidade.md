@@ -114,8 +114,14 @@ Adaptação da forma para lidar com outros dispositivos, como tablets, celulares
 > ## Critérios de Medição
 
 > ### • Grau de Substituição
-> O valor 1 subtraído pela razão entre o valor 1 e o total de aplicação semelhantes
+> O valor 1 subtraído pela razão entre o valor 1 e o total de sistemas semelhantes
 > #### Metodologia
+> Mapear sistemas que ofereçam um conjunto de operações semelhantes.
+
+> ### • Grau de Adaptabilidade
+> O valor 1 subtraído pela razão entre o valor 1 e o total de produtos compatíveis
+> #### Metodologia
+> Mapear produtos capazes de integrar o sistema com grau de coexistência maior que ou igual a 50%
 
 ***
 
