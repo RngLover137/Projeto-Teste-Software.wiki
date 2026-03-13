@@ -71,14 +71,17 @@ Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de
 > ### • Grau de Apropriação 
 > A média ponderada em relação as avaliações de apropriação feitas por usuários com diferentes perfis
 > #### Metodologia
+> Aplicação de questionários de avaliação
 
 > ### • Grau de Operação
-> O tempo médio que os usuários levam para realizar uma operação
+> A média do tempo médio que cada usuário leva para realizar uma operação
 > #### Metodologia
+> Aplicação de ferramentas ou funções que registrem os momentos em que uma operação foi iniciada e finalizada.
 
 > ### • Grau de Proteção contra Erros 
 > A razão entre o total de operações reversíveis e o total de operações
 > #### Metodologia
+> Mapear e classificar cada operação como "reversível" (se é possível retornar ao estado inicial) ou "não reversível".
 
 ***
 
