@@ -26,7 +26,7 @@ Metodologia -> uso de ferramentas de medição de consumo de recursos (ex.: gere
 
 Grau de Interoperabilidade -> a razão entre o total de entidades compartilhadas e o total de entidades.
 
-Metodologia -> classificação de cada entidade do sistema como "compartilhada" (se compartilha dados com outros dispositivos), ou "não compartilhada".
+Metodologia -> classificação de cada entidade do sistema como "compartilhada" (se compartilha dados com outros sistemas), ou "não compartilhada".
 
 ***
 
