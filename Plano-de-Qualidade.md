@@ -93,18 +93,22 @@ Faz com que o sistema seja estruturalmente mais estável, minimizando a ocorrên
 > ### • Grau de Infalibilidade
 > A razão entre o total de falhas resolvidas e o total de falhas encontradas
 > #### Metodologia
+> Mapear e classificar cada falha como "resolvida" ou "não-resolvida".
 
 > ### • Grau de Disponibilidade
 > A razão entre o total de tempo em atividade e o total de tempo em atividade planejado
 > #### Metodologia
+> Aplicar ferramentas ou funções que realizem o monitoramento do tempo de atividade do sistema.
 
 > ### • Grau de Tolerância
 > A razão entre o total de falhas não-críticas e o total de falhas encontradas
 > #### Metodologia
+> Mapear e classificar cada falha encontrada como "crítica" (se trava ou inviabiliza o sistema) ou "não-crítica" (se o sistema continua operando).
 
 > ### • Grau de Recuperabilidade
 > A razão entre o total de falhas com sucesso na recuperação e o total de falhas encontradas
 > #### Metodologia
+> Mapear e classificar cada falha encontrada como "recuperável" (se o sistema consegue retornar ao estado anterior) ou "irrecuperável" (se o sistema perde dados ou informações).
 
 ***
 
