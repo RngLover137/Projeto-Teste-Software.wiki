@@ -8,11 +8,11 @@ Metodologia -> classificação de cada função como "conforme" (se realiza 100%
 
 Grau de Adequação -> a razão entre o total de funções satisfatórias e o total de funções.
 
-Metodologia -> classificação de cada função como "satisfatória" (se satisfaz ou apoia algum requisito), ou não satisfatória (se não satisfaz e nem apoia nenhum requisito).
+Metodologia -> classificação de cada função como "satisfatória" (se satisfaz ou apoia algum requisito), ou não satisfatória.
 
 Grau de Completude -> a razão entre o total de requisitos satisfeitos e o total de requisitos.
 
-Metodologia -> classificação de cada requisito como "satisfeito" (se foi implementado corretamente), ou "não satisfeito" (se não foi implementado corretamente).
+Metodologia -> classificação de cada requisito como "satisfeito" (se foi implementado com êxito), ou "não satisfeito".
 
 ***
 
@@ -22,11 +22,11 @@ Permite que o sistema consiga intercambiar dados, recursos e informações de fo
 ### Critérios de Medição
 Grau de Coexistência -> a média harmônica entre as taxas de disponibilidade resultantes dos recursos sobre condições de estresse.
 
-Metodologia -> uso de ferramentas de medição de uso de recursos (ex.: gerenciador de tarefas) aplicadas ao sistema utilizando o máximo de funções, parâmetros e valores em determinado ambiente de hardware. Cada taxa de disponibilidade de recurso pode ser adquirida subtraindo a quantidade total do recurso pela quantidade em uso pelo sistema. Um exemplo de ferramenta de medição é o gerenciador de tarefas.
+Metodologia -> uso de ferramentas de medição de consumo de recursos (ex.: gerenciador de tarefas) aplicadas ao sistema utilizando o máximo de funções, parâmetros e valores em determinado ambiente de hardware. Cada taxa de disponibilidade de recurso pode ser adquirida subtraindo a quantidade total do recurso pela quantidade em consumo pelo sistema.
 
 Grau de Interoperabilidade -> a razão entre o total de entidades compartilhadas e o total de entidades.
 
-Metodologia -> 
+Metodologia -> classificação de cada entidade do sistema como "compartilhada" (se compartilha dados com outros dispositivos), ou "não compartilhada".
 
 ***
 
