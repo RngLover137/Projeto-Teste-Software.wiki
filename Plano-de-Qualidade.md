@@ -3,13 +3,13 @@ Garante que o sistema contenha conjuntos de funções eficazes, completos e apro
 
 ## Critérios de Medição
 
-### * Grau de Correção
+### 1. Grau de Correção
 A razão entre o total de funções conformes e o total de funções
 
 > #### Metodologia
 > Mapear e classificar cada função como "conforme" (se realiza 100% do proposto), ou não conforme (se apresenta falhas ou comportamento inesperado).
 
-### Grau de Adequação 
+### 2. Grau de Adequação 
 A razão entre o total de funções satisfatórias e o total de funções
 
 > #### Metodologia
