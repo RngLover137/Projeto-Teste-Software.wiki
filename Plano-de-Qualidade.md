@@ -2,16 +2,16 @@
 Garante que o sistema contenha conjuntos de funções eficazes, completos e apropriados aos objetivos e aos usuários.
 
 ### Critérios de Medição
-Grau de Correção - a razão entre o total de funções que realizam o que propõe e o total de funções.
+Grau de Correção -> a razão entre o total de funções conformes e o total de funções.
+Metodologia -> cada função deve ser classificada como "conforme" (se realiza 100% do proposto), ou não conforme (se apresenta falhas ou comportamento inesperado).
 
-Metodologia 
+Grau de Adequação -> a razão entre o total de funções satisfatórias e o total de funções.
+Metodologia -> cada função deve ser classificada como "satisfatória" (se satisfaz ou apoia algum requisito), ou não satisfatória (se não satisfaz e nem apoia nenhum requisito).
 
-Em primeiro, deve ser feito o mapeamento de todas as funções, em que todas as funções devem ser listadas. Em segundo, deve ser feito o registro de conformidade, em que cada função deve ser classificada como "conforme", se realiza 100% do proposto, ou não conforme, se apresenta falhas ou comportamento inesperado.
 
-> 2. Grau de Adequação: a razão entre o total de funções que satisfazem objetivos e o total de funções.
-> * Metodologia:
+> 3. Grau de Completude: a razão entre o total de requisitos satisfeitos e o total de requisitos.
+Metodologia -> cada requisito deve ser classificado como "satisfeito" (se foi implementado corretamente), ou "não satisfeito" (se não foi implementado corretamente).
 
-> 3. Grau de Completude: a razão entre o total de objetivos satisfeitos e o total de objetivos.
 > * Metodologia:
 
 ***
