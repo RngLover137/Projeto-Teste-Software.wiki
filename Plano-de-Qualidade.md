@@ -51,6 +51,8 @@ Faz com que o sistema seja estruturalmente mais estável, minimizando a ocorrên
 
 ### Flexibilidade
 Adaptação da forma para lidar com outros dispositivos, como tablets, celulares, notebooks e desktops, aumentando a capacidade de aplicação sob diferentes contextos operacionais.
+> Grau de Substituição: 1 subtraído pela razão entre 1 e o total de aplicação semelhantes.
+
 
 > Metodologia de Validação: 
 
