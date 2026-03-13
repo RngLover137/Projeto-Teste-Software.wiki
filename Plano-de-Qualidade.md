@@ -11,13 +11,11 @@ A razão entre o total de funções conformes e o total de funções
 
 ### 2. Grau de Adequação 
 A razão entre o total de funções satisfatórias e o total de funções
-
 > #### Metodologia
 > Mapear e classificar cada função como "satisfatória" (se satisfaz ou apoia algum requisito), ou não satisfatória.
 
-> ### Grau de Completude 
-> A razão entre o total de requisitos satisfeitos e o total de requisitos
->
+### 3. Grau de Completude 
+A razão entre o total de requisitos satisfeitos e o total de requisitos
 > #### Metodologia
 > Mapear e classificar cada requisito como "satisfeito" (se foi implementado com êxito), ou "não satisfeito".
 
