@@ -16,14 +16,17 @@ Metodologia -> cada requisito deve ser classificado como "satisfeito" (se foi im
 
 ***
 
-### Compatibilidade
+## Compatibilidade
 Permite que o sistema consiga intercambiar dados, recursos e informações de forma sustentável com dispositivos de saúde ou de monitoramento.
 
-> Critérios de Medição
-> * Grau de Coexistência: a média harmônica entre as taxas de disponibilidade resultantes dos recursos sobre condições de estresse.
-> * Grau de Interoperabilidade: a razão entre o total de entidades compartilhadas e o total de entidades.
+### Critérios de Medição
+Grau de Coexistência -> a média harmônica entre as taxas de disponibilidade resultantes dos recursos sobre condições de estresse.
 
-> Metodologia de Validação: 
+Metodologia -> Utilização de ferramentas de medição de uso de recursos (ex.: gerenciador de tarefas) aplicadas ao sistema utilizando o máximo de funções, parâmetros e valores em determinado ambiente de hardware. Cada taxa de disponibilidade de recurso pode ser adquirida subtraindo a quantidade total do recurso pela quantidade em uso pelo sistema. Um exemplo de ferramenta de medição é o gerenciador de tarefas.
+
+Grau de Interoperabilidade -> a razão entre o total de entidades compartilhadas e o total de entidades.
+
+Metodologia -> 
 
 ***
 
