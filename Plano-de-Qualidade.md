@@ -2,7 +2,7 @@
 Garante que o sistema contenha conjuntos de funções eficazes, completos e apropriados aos objetivos e aos usuários.
 
 ## Critérios de Medição
->
+
 > ### 1. Grau de Correção
 > A razão entre o total de funções conformes e o total de funções
 > #### Metodologia
@@ -23,7 +23,7 @@ Garante que o sistema contenha conjuntos de funções eficazes, completos e apro
 # Compatibilidade
 Permite que o sistema consiga intercambiar dados, recursos e informações de forma sustentável com dispositivos de saúde ou de monitoramento.
 
-> ## Critérios de Medição
+## Critérios de Medição
 
 > ### Grau de Coexistência 
 > A média harmônica entre as taxas de disponibilidade resultantes dos recursos sobre condições de estresse
@@ -42,15 +42,31 @@ Permite que o sistema consiga intercambiar dados, recursos e informações de fo
 ### Interatividade
 Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de usuários.
 
-> Critérios de Medição
-> * Grau de Engajamento: a média ponderada em relação a avaliação geral por parte dos usuários
-> * Grau de Inclusividade: a média ponderada em relação as avaliações de inclusividade por parte dos usuários
-> * Grau de Assistência: a média ponderada em relação as avaliações de assistência por parte dos usuários
-> * Grau de Aprendizagem: a média ponderada em relação as avaliações de aprendizagem por parte dos usuários
-> * Grau de Auto-Descrição: a razão entre o total de funções auto-explicativas e o total de funções 
-> * Grau de Apropriação: a média ponderada em relação as avaliações de apropriação por parte dos usuários
-> * Grau de Operação: a média ponderada em relação as avaliações de operabilidade por parte dos usuários
-> * Grau de Proteção contra Erros: a média ponderada em relação as avaliações de proteção por parte dos usuários
+## Critérios de Medição
+
+> Grau de Engajamento
+> A média ponderada em relação a avaliação geral por parte dos usuários
+>
+> Grau de Inclusividade
+> A média ponderada em relação as avaliações de inclusividade por parte dos usuários
+> 
+> Grau de Assistência
+> A média ponderada em relação as avaliações de assistência por parte dos usuários
+>
+> Grau de Aprendizagem
+> A média ponderada em relação as avaliações de aprendizagem por parte dos usuários
+>
+> Grau de Auto-Descrição
+> A razão entre o total de funções auto-explicativas e o total de funções
+> 
+> Grau de Apropriação 
+> A média ponderada em relação as avaliações de apropriação por parte dos usuários
+>
+> Grau de Operação
+> A média ponderada em relação as avaliações de operabilidade por parte dos usuários
+>
+> Grau de Proteção contra Erros 
+> A média ponderada em relação as avaliações de proteção por parte dos usuários
 
 ***
 
