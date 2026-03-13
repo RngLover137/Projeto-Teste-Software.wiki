@@ -44,28 +44,28 @@ Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de
 
 ## Critérios de Medição
 
-> Grau de Engajamento
+> ### 1. Grau de Engajamento
 > A média ponderada em relação a avaliação geral por parte dos usuários
 >
-> Grau de Inclusividade
+> ### 2. Grau de Inclusividade
 > A média ponderada em relação as avaliações de inclusividade por parte dos usuários
 > 
-> Grau de Assistência
+> ### 3. Grau de Assistência
 > A média ponderada em relação as avaliações de assistência por parte dos usuários
 >
-> Grau de Aprendizagem
+> ### 4. Grau de Aprendizagem
 > A média ponderada em relação as avaliações de aprendizagem por parte dos usuários
 >
-> Grau de Auto-Descrição
+> ### 5. Grau de Auto-Descrição
 > A razão entre o total de funções auto-explicativas e o total de funções
 > 
-> Grau de Apropriação 
+> ### 6. Grau de Apropriação 
 > A média ponderada em relação as avaliações de apropriação por parte dos usuários
 >
-> Grau de Operação
+> ### 7. Grau de Operação
 > A média ponderada em relação as avaliações de operabilidade por parte dos usuários
 >
-> Grau de Proteção contra Erros 
+> ### 8. Grau de Proteção contra Erros 
 > A média ponderada em relação as avaliações de proteção por parte dos usuários
 
 ***
