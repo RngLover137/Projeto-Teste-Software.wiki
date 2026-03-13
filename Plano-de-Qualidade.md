@@ -17,7 +17,7 @@ Garante que o sistema contenha conjuntos de funções eficazes, completos e apro
 
 > ### Grau de Completude 
 > A razão entre o total de requisitos satisfeitos e o total de requisitos
-
+>
 > #### Metodologia
 > Mapear e classificar cada requisito como "satisfeito" (se foi implementado com êxito), ou "não satisfeito".
 
