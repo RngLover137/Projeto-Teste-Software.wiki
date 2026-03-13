@@ -4,15 +4,15 @@ Garante que o sistema contenha conjuntos de funções eficazes, completos e apro
 ### Critérios de Medição
 Grau de Correção -> a razão entre o total de funções conformes e o total de funções.
 
-Metodologia -> cada função deve ser classificada como "conforme" (se realiza 100% do proposto), ou não conforme (se apresenta falhas ou comportamento inesperado).
+Metodologia -> classificação de cada função como "conforme" (se realiza 100% do proposto), ou não conforme (se apresenta falhas ou comportamento inesperado).
 
 Grau de Adequação -> a razão entre o total de funções satisfatórias e o total de funções.
 
-Metodologia -> cada função deve ser classificada como "satisfatória" (se satisfaz ou apoia algum requisito), ou não satisfatória (se não satisfaz e nem apoia nenhum requisito).
+Metodologia -> classificação de cada função como "satisfatória" (se satisfaz ou apoia algum requisito), ou não satisfatória (se não satisfaz e nem apoia nenhum requisito).
 
 Grau de Completude -> a razão entre o total de requisitos satisfeitos e o total de requisitos.
 
-Metodologia -> cada requisito deve ser classificado como "satisfeito" (se foi implementado corretamente), ou "não satisfeito" (se não foi implementado corretamente).
+Metodologia -> classificação de cada requisito como "satisfeito" (se foi implementado corretamente), ou "não satisfeito" (se não foi implementado corretamente).
 
 ***
 
@@ -22,7 +22,7 @@ Permite que o sistema consiga intercambiar dados, recursos e informações de fo
 ### Critérios de Medição
 Grau de Coexistência -> a média harmônica entre as taxas de disponibilidade resultantes dos recursos sobre condições de estresse.
 
-Metodologia -> Utilização de ferramentas de medição de uso de recursos (ex.: gerenciador de tarefas) aplicadas ao sistema utilizando o máximo de funções, parâmetros e valores em determinado ambiente de hardware. Cada taxa de disponibilidade de recurso pode ser adquirida subtraindo a quantidade total do recurso pela quantidade em uso pelo sistema. Um exemplo de ferramenta de medição é o gerenciador de tarefas.
+Metodologia -> uso de ferramentas de medição de uso de recursos (ex.: gerenciador de tarefas) aplicadas ao sistema utilizando o máximo de funções, parâmetros e valores em determinado ambiente de hardware. Cada taxa de disponibilidade de recurso pode ser adquirida subtraindo a quantidade total do recurso pela quantidade em uso pelo sistema. Um exemplo de ferramenta de medição é o gerenciador de tarefas.
 
 Grau de Interoperabilidade -> a razão entre o total de entidades compartilhadas e o total de entidades.
 
