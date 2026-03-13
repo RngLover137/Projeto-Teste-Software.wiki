@@ -47,22 +47,22 @@ Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de
 > ### • Grau de Engajamento
 > A média ponderada sobre a avaliação geral do sistema por parte dos usuários
 > #### Metodologia
-> Aplicação de questionários de avaliação
+> Realização de pesquisas ou aplicação de questionários de avaliação
 
 > ### • Grau de Inclusividade
 > A média ponderada sobre as avaliações de inclusividade feitas por usuários em diferentes contextos sociais
 > #### Metodologia
-> Aplicação de questionários de avaliação
+> Realização de pesquisas ou aplicação de questionários de avaliação
 
 > ### • Grau de Assistência
 > A média ponderada sobre as avaliações de assistência feitas por usuários com diferentes níveis de cognição
 > #### Metodologia
-> Aplicação de questionários de avaliação
+> Realização de pesquisas ou aplicação de questionários de avaliação
 
 > ### • Grau de Aprendizagem
 > A média ponderada sobre as médias das notas de avaliação do nível de aprendizagem de cada operação do sistema
 > #### Metodologia
-> Aplicação de questionários de avaliação
+> Realização de pesquisas ou aplicação de questionários de avaliação
 
 > ### • Grau de Auto-Descrição
 > A razão entre o total de operações auto-explicativas e o total de operações
@@ -71,7 +71,7 @@ Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de
 > ### • Grau de Apropriação 
 > A média ponderada em relação as avaliações de apropriação feitas por usuários com diferentes perfis
 > #### Metodologia
-> Aplicação de questionários de avaliação
+> Realização de pesquisas ou aplicação de questionários de avaliação
 
 > ### • Grau de Operação
 > A média do tempo médio que cada usuário leva para realizar uma operação
