@@ -10,11 +10,9 @@ Grau de Adequação -> a razão entre o total de funções satisfatórias e o to
 
 Metodologia -> cada função deve ser classificada como "satisfatória" (se satisfaz ou apoia algum requisito), ou não satisfatória (se não satisfaz e nem apoia nenhum requisito).
 
+Grau de Completude -> a razão entre o total de requisitos satisfeitos e o total de requisitos.
 
-> 3. Grau de Completude: a razão entre o total de requisitos satisfeitos e o total de requisitos.
 Metodologia -> cada requisito deve ser classificado como "satisfeito" (se foi implementado corretamente), ou "não satisfeito" (se não foi implementado corretamente).
-
-> * Metodologia:
 
 ***
 
