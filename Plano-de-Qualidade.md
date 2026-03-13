@@ -99,10 +99,10 @@ Adaptação da forma para lidar com outros dispositivos, como tablets, celulares
 
 ***
 
-### Segurança do Sistema
+# Segurança do Sistema
 Protege o sistema contra a malícia e contra falhas do próprio sistema.
 
 ***
 
-### Segurança da Vida
+# Segurança da Vida
 Protege os seres vivos e os recursos que os afetam contra as ações do sistema.
