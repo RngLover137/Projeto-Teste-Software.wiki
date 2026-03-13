@@ -20,10 +20,10 @@ Garante que o sistema contenha conjuntos de funções eficazes, completos e apro
 
 ***
 
-# Compatibilidade
+# 2. Compatibilidade
 Permite que o sistema consiga intercambiar dados, recursos e informações de forma sustentável com dispositivos de saúde ou de monitoramento.
 
-## Critérios de Medição
+> ## Critérios de Medição
 
 > ### • Grau de Coexistência 
 > A média harmônica entre as taxas de disponibilidade resultantes dos recursos sobre condições de estresse
@@ -39,10 +39,10 @@ Permite que o sistema consiga intercambiar dados, recursos e informações de fo
 
 ***
 
-# Interatividade
+# 3. Interatividade
 Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de usuários.
 
-## Critérios de Medição
+> ## Critérios de Medição
 
 > ### • Grau de Engajamento
 > A média ponderada em relação a avaliação geral por parte dos usuários
@@ -70,10 +70,10 @@ Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de
 
 ***
 
-# Confiabilidade
+# 3. Confiabilidade
 Faz com que o sistema seja estruturalmente mais estável, minimizando a ocorrência e o impacto de falhas sobre as operações do sistema e sobre a recuperabilidade de dados e estados.
 
-## Critérios de Medição
+> ## Critérios de Medição
 
 > ### • Grau de Infalibilidade
 > A razão entre o total de falhas resolvidas e o total de falhas encontradas
@@ -89,10 +89,10 @@ Faz com que o sistema seja estruturalmente mais estável, minimizando a ocorrên
 
 ***
 
-### Flexibilidade
+# 4. Flexibilidade
 Adaptação da forma para lidar com outros dispositivos, como tablets, celulares, notebooks e desktops, aumentando a capacidade de aplicação sob diferentes contextos operacionais.
 
-## Critérios de Medição
+> ## Critérios de Medição
 
 > ### • Grau de Substituição
 > O valor 1 subtraído pela razão entre o valor 1 e o total de aplicação semelhantes.
