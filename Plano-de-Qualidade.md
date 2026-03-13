@@ -67,6 +67,7 @@ Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de
 > ### • Grau de Auto-Descrição
 > A razão entre o total de operações auto-explicativas e o total de operações
 > #### Metodologia
+> Realização de inspeção técnica de interface (Avaliação Heurística) para classificar cada operação como "auto-explicativa" (se possui rótulos, ícones e mensagens de ajuda que dispensam manuais) ou "não auto-explicativa".
  
 > ### • Grau de Apropriação 
 > A média ponderada em relação as avaliações de apropriação feitas por usuários com diferentes perfis
