@@ -4,15 +4,15 @@ Garante que o sistema contenha conjuntos de funções eficazes, completos e apro
 ### Critérios de Medição
 Grau de Correção -> a razão entre o total de funções conformes e o total de funções.
 
-Metodologia -> classificação de cada função como "conforme" (se realiza 100% do proposto), ou não conforme (se apresenta falhas ou comportamento inesperado).
+Metodologia -> mapeamento e classificação de cada função como "conforme" (se realiza 100% do proposto), ou não conforme (se apresenta falhas ou comportamento inesperado).
 
 Grau de Adequação -> a razão entre o total de funções satisfatórias e o total de funções.
 
-Metodologia -> classificação de cada função como "satisfatória" (se satisfaz ou apoia algum requisito), ou não satisfatória.
+Metodologia -> mapeamento e classificação de cada função como "satisfatória" (se satisfaz ou apoia algum requisito), ou não satisfatória.
 
 Grau de Completude -> a razão entre o total de requisitos satisfeitos e o total de requisitos.
 
-Metodologia -> classificação de cada requisito como "satisfeito" (se foi implementado com êxito), ou "não satisfeito".
+Metodologia -> mapeamento e classificação de cada requisito como "satisfeito" (se foi implementado com êxito), ou "não satisfeito".
 
 ***
 
@@ -26,7 +26,7 @@ Metodologia -> uso de ferramentas de medição de consumo de recursos (ex.: gere
 
 Grau de Interoperabilidade -> a razão entre o total de entidades compartilhadas e o total de entidades.
 
-Metodologia -> classificação de cada entidade do sistema como "compartilhada" (se compartilha dados com outros sistemas), ou "não compartilhada".
+Metodologia -> mapeamento e classificação de cada entidade do sistema como "compartilhada" (se compartilha dados com outros sistemas), ou "não compartilhada".
 
 ***
 
