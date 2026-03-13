@@ -31,7 +31,7 @@ Permite que o sistema consiga intercambiar dados, recursos e informações de fo
 > #### Metodologia 
 > Usar ferramentas de medição de consumo de recursos (ex.: gerenciador de tarefas) aplicadas ao sistema utilizando o máximo de funções, parâmetros e valores em determinado ambiente de hardware. Cada taxa de disponibilidade de recurso pode ser adquirida subtraindo a quantidade total do recurso pela quantidade em consumo pelo sistema.
 
-> Grau de Interoperabilidade 
+> ### Grau de Interoperabilidade 
 > A razão entre o total de entidades compartilhadas e o total de entidades
 >
 > #### Metodologia
@@ -39,49 +39,63 @@ Permite que o sistema consiga intercambiar dados, recursos e informações de fo
 
 ***
 
-### Interatividade
+# Interatividade
 Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de usuários.
 
 ## Critérios de Medição
 
 > ### 1. Grau de Engajamento
 > A média ponderada em relação a avaliação geral por parte dos usuários
->
+
 > ### 2. Grau de Inclusividade
 > A média ponderada em relação as avaliações de inclusividade por parte dos usuários
-> 
+ 
 > ### 3. Grau de Assistência
 > A média ponderada em relação as avaliações de assistência por parte dos usuários
->
+
 > ### 4. Grau de Aprendizagem
 > A média ponderada em relação as avaliações de aprendizagem por parte dos usuários
->
+
 > ### 5. Grau de Auto-Descrição
 > A razão entre o total de funções auto-explicativas e o total de funções
-> 
+ 
 > ### 6. Grau de Apropriação 
 > A média ponderada em relação as avaliações de apropriação por parte dos usuários
->
+
 > ### 7. Grau de Operação
 > A média ponderada em relação as avaliações de operabilidade por parte dos usuários
->
+
 > ### 8. Grau de Proteção contra Erros 
 > A média ponderada em relação as avaliações de proteção por parte dos usuários
 
 ***
 
-### Confiabilidade
+# Confiabilidade
 Faz com que o sistema seja estruturalmente mais estável, minimizando a ocorrência e o impacto de falhas sobre as operações do sistema e sobre a recuperabilidade de dados e estados.
-> * Grau de Infalibilidade: a razão entre o total de falhas resolvidas e o total de falhas encontradas
-> * Grau de Disponibilidade: a razão entre o total de tempo em atividade e o total de tempo em atividade planejado
-> * Grau de Tolerância: a razão entre o total de falhas não-críticas e o total de falhas encontradas
-> * Grau de Recuperabilidade: a razão entre o total de falhas com sucesso na recuperação e o total de falhas encontradas
+
+## Critérios de Medição
+
+> ### 1. Grau de Infalibilidade
+> A razão entre o total de falhas resolvidas e o total de falhas encontradas
+
+> ### 2. Grau de Disponibilidade
+> A razão entre o total de tempo em atividade e o total de tempo em atividade planejado
+
+> ### 3. Grau de Tolerância
+> A razão entre o total de falhas não-críticas e o total de falhas encontradas
+
+> ### 4. Grau de Recuperabilidade
+> A razão entre o total de falhas com sucesso na recuperação e o total de falhas encontradas
 
 ***
 
 ### Flexibilidade
 Adaptação da forma para lidar com outros dispositivos, como tablets, celulares, notebooks e desktops, aumentando a capacidade de aplicação sob diferentes contextos operacionais.
-> Grau de Substituição: 1 subtraído pela razão entre 1 e o total de aplicação semelhantes.
+
+## Critérios de Medição
+
+> ### 1. Grau de Substituição
+> O valor 1 subtraído pela razão entre o valor 1 e o total de aplicação semelhantes.
 
 ***
 
