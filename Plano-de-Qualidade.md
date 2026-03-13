@@ -2,11 +2,15 @@
 Garante que o sistema contenha conjuntos de funções eficazes, completos e apropriados aos objetivos e aos usuários.
 
 > Critérios de Medição
-> * Grau de Correção: a razão entre o total de funções que realizam o que propõe e o total de funções.
-> * Grau de Adequação: a razão entre o total de funções que satisfazem objetivos e o total de funções.
-> * Grau de Completude: a razão entre o total de objetivos satisfeitos e o total de objetivos.
+> Grau de Correção: a razão entre o total de funções que realizam o que propõe e o total de funções.
+> Metodologia: 
 
-> Metodologia de Validação
+> * Grau de Adequação: a razão entre o total de funções que satisfazem objetivos e o total de funções.
+> Metodologia:
+
+> * Grau de Completude: a razão entre o total de objetivos satisfeitos e o total de objetivos.
+> Metodologia:
+
 
 ***
 
@@ -34,8 +38,6 @@ Torna o sistema fácil, reconhecível e convidativo para os diferentes perfis de
 > * Grau de Operação: a média ponderada em relação as avaliações de operabilidade por parte dos usuários
 > * Grau de Proteção contra Erros: a média ponderada em relação as avaliações de proteção por parte dos usuários
 
-> Metodologia de Validação: 
-
 ***
 
 ### Confiabilidade
@@ -45,27 +47,18 @@ Faz com que o sistema seja estruturalmente mais estável, minimizando a ocorrên
 > * Grau de Tolerância: a razão entre o total de falhas não-críticas e o total de falhas encontradas
 > * Grau de Recuperabilidade: a razão entre o total de falhas com sucesso na recuperação e o total de falhas encontradas
 
-> Metodologia de Validação: 
-
 ***
 
 ### Flexibilidade
 Adaptação da forma para lidar com outros dispositivos, como tablets, celulares, notebooks e desktops, aumentando a capacidade de aplicação sob diferentes contextos operacionais.
 > Grau de Substituição: 1 subtraído pela razão entre 1 e o total de aplicação semelhantes.
 
-
-> Metodologia de Validação: 
-
 ***
 
 ### Segurança do Sistema
 Protege o sistema contra a malícia e contra falhas do próprio sistema.
 
-> Metodologia de Validação: 
-
 ***
 
 ### Segurança da Vida
 Protege os seres vivos e os recursos que os afetam contra as ações do sistema.
-
-> Metodologia de Validação: 
