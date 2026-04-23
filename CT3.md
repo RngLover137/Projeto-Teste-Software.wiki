@@ -6,16 +6,17 @@
 - Técnica: Valor de Borda
 
 ## Descrição
-Validar criação de tarefa no limite de horário permitido.
+Validar criação de tarefa no horário limite.
 
 ## Requisito(s)
 R2
 
 ## Entradas
-Horário mínimo e máximo permitido
+00:00 e 23:59
 
 ## Passos
-1. Criar tarefa no horário limite
+1. Criar tarefa no horário mínimo
+2. Criar tarefa no horário máximo
 
 ## Resultado Esperado
-Tarefa aceita
+Tarefas aceitas
