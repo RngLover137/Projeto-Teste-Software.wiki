@@ -21,15 +21,3 @@ Severidade ↓ / Ocorrência → | 1–3 (Baixa) | 4–6 (Média) | 7–10 (Alta
 8–10 (Alta) | Médio | Alto | Crítico
 5–7 (Média) | Baixo | Médio | Alto
 1–4 (Baixa) | Baixo | Baixo | Médio
-
-## Classificação dos riscos:
-### Crítico:
-Notificação não enviada (10 × 5)
-### Alto:
-Vínculo incorreto
-Dados incorretos de dispositivo
-Tarefas com erro de horário
-Notificação atrasada
-### Médio:
-Interface confusa
-Falha de cadastro
