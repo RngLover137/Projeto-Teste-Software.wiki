@@ -6,16 +6,20 @@
 - Técnica: Valor de Borda
 
 ## Descrição
-Validar rejeição de horário fora do limite.
+Validar rejeição de horário inválido.
 
 ## Requisito(s)
 R2
 
-## Modo de Falha
+## Modo(s) de Falha
 F2
 
 ## Entradas
-Horário fora do intervalo válido
+Horário fora do intervalo
+
+## Passos
+1. Inserir horário inválido
+2. Salvar tarefa
 
 ## Resultado Esperado
 Sistema rejeita tarefa
