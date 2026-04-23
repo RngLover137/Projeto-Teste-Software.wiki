@@ -6,17 +6,21 @@
 - Técnica: Partição de Equivalência
 
 ## Descrição
-Validar cadastro com dados válidos.
+Validar cadastro de usuário com dados válidos.
 
 ## Requisito(s)
 R1
 
+## Pré-condições
+Sistema disponível
+
 ## Entradas
-Dados completos e válidos
+Nome válido, email válido, senha válida
 
 ## Passos
-1. Inserir dados válidos
-2. Submeter cadastro
+1. Acessar cadastro
+2. Inserir dados válidos
+3. Confirmar
 
 ## Resultado Esperado
 Cadastro realizado com sucesso
