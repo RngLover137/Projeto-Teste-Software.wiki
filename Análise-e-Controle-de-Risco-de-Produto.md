@@ -1,6 +1,5 @@
 _Heitor Alves Rebouças_
 # Tabela FMEA
-
 Função | Modo de Falha | Efeito | Causa | Severidade (S) | Ocorrência (O) | Detecção (D) | RPN | Ação
 -- | -- | -- | -- | -- | -- | -- | -- | --
 Cadastro de usuários | Vínculo incorreto entre usuário e assistido | Acesso indevido a dados | Falha na lógica de associação | 10 | 4 | 6 | 240 | Validar regras de vínculo
@@ -16,9 +15,21 @@ Integração | Dados incorretos de dispositivo | Decisão errada | Falha de inte
 Troca de turnos | Troca não registrada | Responsabilidade perdida | Erro lógico | 8 | 4 | 5 | 160 | Validar registro
 Interface | Interface confusa | Uso incorreto | UX inadequado | 6 | 6 | 3 | 108 | Testar usabilidade
 
-# Matriz FMEA
+# Matriz FMEA e Classificação de Riscos
 Severidade ↓ / Ocorrência → | 1–3 (Baixa) | 4–6 (Média) | 7–10 (Alta)
 -- | -- | -- | --
 8–10 (Alta) | Médio | Alto | Crítico
 5–7 (Média) | Baixo | Médio | Alto
 1–4 (Baixa) | Baixo | Baixo | Médio
+
+## Classificação dos riscos:
+### Crítico:
+Notificação não enviada (10 × 5)
+### Alto:
+Vínculo incorreto
+Dados incorretos de dispositivo
+Tarefas com erro de horário
+Notificação atrasada
+### Médio:
+Interface confusa
+Falha de cadastro
