@@ -1,12 +1,18 @@
 # Modelo de Caso de Teste
 
+## Instruções
+Preencher todos os campos abaixo para cada caso de teste.  
+Relacionar sempre o teste a pelo menos um requisito (R#) e/ou modo de falha (F#).
+
+---
+
 ## Identificação
 - ID do Teste:
 - Tipo: (Aceite / Controle de Falha)
 - Técnica: (Partição de Equivalência / Valor de Borda / Tabela de Decisão)
 
 ## Descrição
-Breve descrição do objetivo do teste.
+Objetivo do teste.
 
 ## Requisito(s) Relacionado(s)
 Ex: R1, R2...
@@ -15,7 +21,7 @@ Ex: R1, R2...
 Ex: F1, F2...
 
 ## Pré-condições
-Condições necessárias antes da execução.
+Estado necessário antes da execução.
 
 ## Entradas
 Dados utilizados no teste.
