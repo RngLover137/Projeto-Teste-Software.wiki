@@ -1,6 +1,8 @@
-_Heitor Alves_
 # Ações de Controle Baseadas em Testes
 
+***
+
+_Heitor Alves_
 ## 1. Teste de Autenticação
 - **Descrição:** Validar login com credenciais corretas, incorretas e vazias.  
 - **Modo de falha relacionado:** Falha no login  
@@ -27,4 +29,7 @@ _Heitor Alves_
 
 ## 7. Teste de Persistência
 - **Descrição:** Validar salvamento em condições normais e de falha (queda, timeout).  
-- **Modo de falha relacionado:** Dados não salvos  
+- **Modo de falha relacionado:** Dados não salvos 
+
+***
+ 
