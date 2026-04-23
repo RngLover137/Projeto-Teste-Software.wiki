@@ -11,11 +11,14 @@ Validar bloqueio de acesso indevido.
 ## Requisito(s)
 R6
 
-## Modo de Falha
+## Modo(s) de Falha
 F5
 
 ## Condições
 - Usuário sem permissão
+
+## Passos
+1. Tentar acessar recurso restrito
 
 ## Resultado Esperado
 Acesso negado
