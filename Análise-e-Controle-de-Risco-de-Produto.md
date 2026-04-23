@@ -15,3 +15,10 @@ Segurança | Vazamento de dados | Violação de privacidade | Falha de seguranç
 Integração | Dados incorretos de dispositivo | Decisão errada | Falha de integração | 10 | 3 | 7 | 210 | Testar integração
 Troca de turnos | Troca não registrada | Responsabilidade perdida | Erro lógico | 8 | 4 | 5 | 160 | Validar registro
 Interface | Interface confusa | Uso incorreto | UX inadequado | 6 | 6 | 3 | 108 | Testar usabilidade
+
+# Matriz FMEA
+Severidade ↓ / Ocorrência → | 1–3 (Baixa) | 4–6 (Média) | 7–10 (Alta)
+-- | -- | -- | --
+8–10 (Alta) | Médio | Alto | Crítico
+5–7 (Média) | Baixo | Médio | Alto
+1–4 (Baixa) | Baixo | Baixo | Médio
