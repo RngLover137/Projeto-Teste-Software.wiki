@@ -1,13 +1,13 @@
 # Modelagem de Casos de Teste
 
 ## Partição de Equivalência
-- [CT1 - Cadastro válido](./CT1)
-- [CT2 - Cadastro inválido](./CT2)
+- [CT1 - Cadastro válido](./CT1-Cadastro-Valido)
+- [CT2 - Cadastro inválido](./CT2-Cadastro-Invalido)
 
 ## Valor de Borda
-- [CT3 - Horário limite de tarefa](./CT3)
-- [CT4 - Horário fora do limite](./CT4)
+- [CT3 - Tarefa no limite de horário](./CT3-Horario-Limite)
+- [CT4 - Tarefa fora do limite](./CT4-Horario-Invalido)
 
 ## Tabela de Decisão
-- [CT5 - Envio de notificação](./CT5)
-- [CT6 - Controle de acesso](./CT6)
+- [CT5 - Envio de notificação](./CT5-Notificacao)
+- [CT6 - Controle de acesso](./CT6-Acesso)
