@@ -11,15 +11,15 @@ Validar rejeição de dados inválidos.
 ## Requisito(s)
 R1
 
-## Modo de Falha
+## Modo(s) de Falha
 F1
 
 ## Entradas
-Campos vazios ou inválidos
+Email inválido, campos vazios
 
 ## Passos
 1. Inserir dados inválidos
-2. Submeter cadastro
+2. Confirmar cadastro
 
 ## Resultado Esperado
 Sistema rejeita cadastro
