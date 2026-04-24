@@ -26,7 +26,7 @@ Severidade ↓ / Ocorrência → | 1–3 (Baixa) | 4–6 (Média) | 7–10 (Alta
 
 
 
-## Lucas Ferreira de Oliveira
+_Lucas Ferreira de Oliveira_
 ### Tabela FMEA
 
 | Função | Modo de Falha | Efeito | Causa | S | O | D | RPN | Ação |
