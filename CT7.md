@@ -1,4 +1,4 @@
-# CT7 - Troca de turno com confirmação
+# CT7 - Registro de ocorrência válido
 
 ## Identificação
 - ID do Teste: T6
@@ -6,28 +6,27 @@
 - Técnica: Partição de Equivalência
 
 ## Descrição
-Verificar que o sistema só efetiva a troca de turno quando o novo responsável confirma o aceite.
+Verificar que o sistema aceita o registro de uma ocorrência quando todos os dados obrigatórios são informados corretamente.
 
 ## Requisito(s) Relacionado(s)
-R2
+R3
 
 ## Modo(s) de Falha Relacionado(s)
-F6
+—
 
 ## Pré-condições
-Sistema disponível. Dois usuários com vínculo ativo ao assistido. Turno cadastrado com responsável A.
+Sistema disponível. Usuário autenticado com vínculo ativo ao assistido.
 
 ## Entradas
-Solicitação de troca enviada pelo responsável A para o responsável B. Responsável B confirma o aceite.
+Tipo de ocorrência válido, descrição preenchida, data e hora válidas.
 
 ## Passos
-1. Responsável A solicita troca de turno para responsável B
-2. Sistema envia notificação de solicitação para B
-3. Responsável B acessa a solicitação e confirma o aceite
-4. Sistema registra a troca e atualiza o responsável do turno
+1. Acessar a funcionalidade de registro de ocorrência
+2. Preencher todos os campos obrigatórios com dados válidos
+3. Confirmar o registro
 
 ## Resultado Esperado
-Turno atualizado com responsável B. Histórico de troca registrado. Responsável A recebe confirmação.
+Ocorrência registrada com sucesso e disponível no histórico do assistido.
 
 ## Resultado Obtido
 (Preenchido após execução)
