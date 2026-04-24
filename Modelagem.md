@@ -11,3 +11,19 @@
 ## Tabela de Decisão
 - [CT5 - Envio de notificação](./CT5-Notificacao)
 - [CT6 - Controle de acesso](./CT6-Acesso)
+
+---
+
+_Lucas Ferreira de Oliveira_
+
+### Partição de Equivalência
+- CT7 - Troca de turno com confirmação
+- CT8 - Troca de turno sem confirmação
+
+### Valor de Borda
+- CT9 - Relatório com intervalo de 1 dia (borda mínima)
+- CT10 - Relatório com intervalo de 0 dias (borda inválida)
+
+### Tabela de Decisão
+- CT11 - Acesso ao perfil do assistido por vínculo
+- CT12 - Geração de alerta por medicamento atrasado
