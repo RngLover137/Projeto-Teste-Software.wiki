@@ -21,3 +21,18 @@ Severidade ↓ / Ocorrência → | 1–3 (Baixa) | 4–6 (Média) | 7–10 (Alta
 8–10 (Alta) | Médio | Alto | Crítico
 5–7 (Média) | Baixo | Médio | Alto
 1–4 (Baixa) | Baixo | Baixo | Médio
+
+---
+
+## Lucas Ferreira de Oliveira
+### Tabela FMEA
+
+| Função | Modo de Falha | Efeito | Causa | S | O | D | RPN | Ação |
+|---|---|---|---|---|---|---|---|---|
+| Troca de turnos | Troca aceita sem confirmação do novo responsável | Turno fica descoberto sem que ninguém saiba | Falta de validação de aceite | 9 | 4 | 5 | 180 | Implementar fluxo de confirmação bilateral |
+| Gestão de rotina | Tarefa duplicada na agenda | Atividade executada duas vezes ou ignorada | Falha na verificação de conflito de horário | 7 | 5 | 4 | 140 | Validar conflito antes de salvar tarefa |
+| Integração com dispositivos | Leitura de dado de saúde com atraso | Decisão clínica baseada em dado desatualizado | Falha de sincronização em tempo real | 10 | 3 | 6 | 180 | Timeout e retry com alerta de dado desatualizado |
+| Relatório de atividades | Relatório gerado com dados incompletos | Familiar/especialista toma decisão sem contexto completo | Filtro de data com erro de intervalo | 8 | 4 | 5 | 160 | Validar integridade do intervalo antes de gerar |
+| Controle de acesso | Usuário consegue visualizar dados de paciente sem vínculo | Violação de privacidade | Regra de vínculo não aplicada em consulta de leitura | 10 | 3 | 7 | 210 | Verificar vínculo ativo em toda operação de leitura |
+
+**Legenda:** S = Severidade, O = Ocorrência, D = Detecção, RPN = S × O × D
