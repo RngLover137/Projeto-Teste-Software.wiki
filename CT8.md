@@ -1,4 +1,4 @@
-# CT8 - Troca de turno sem confirmação
+# CT8 - Registro de ocorrência sem dados obrigatórios
 
 ## Identificação
 - ID do Teste: TF6
@@ -6,28 +6,27 @@
 - Técnica: Partição de Equivalência
 
 ## Descrição
-Verificar que o sistema não efetiva a troca de turno quando o novo responsável não confirma o aceite.
+Verificar que o sistema rejeita o registro de uma ocorrência quando campos obrigatórios estão ausentes.
 
 ## Requisito(s) Relacionado(s)
-R2
+R3
 
 ## Modo(s) de Falha Relacionado(s)
-F6
+F3
 
 ## Pré-condições
-Sistema disponível. Turno cadastrado com responsável A. Solicitação de troca enviada para responsável B.
+Sistema disponível. Usuário autenticado com vínculo ativo ao assistido.
 
 ## Entradas
-Responsável B ignora a solicitação (não confirma nem rejeita).
+Tipo de ocorrência não selecionado, descrição vazia.
 
 ## Passos
-1. Responsável A solicita troca de turno
-2. Sistema envia notificação para B
-3. B não responde dentro do prazo definido
-4. Sistema verifica expiração da solicitação
+1. Acessar a funcionalidade de registro de ocorrência
+2. Deixar campos obrigatórios em branco
+3. Tentar confirmar o registro
 
 ## Resultado Esperado
-Troca não efetivada. Turno permanece com responsável A. A recebe alerta de que a troca expirou sem confirmação.
+Sistema exibe mensagem de erro indicando os campos obrigatórios não preenchidos. Ocorrência não é registrada.
 
 ## Resultado Obtido
 (Preenchido após execução)
