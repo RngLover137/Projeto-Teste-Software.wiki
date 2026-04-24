@@ -17,13 +17,13 @@
 _Lucas Ferreira de Oliveira_
 
 ## Partição de Equivalência
-- [CT7 - Troca de turno com confirmação](./CT7)
-- [CT8 - Troca de turno sem confirmação](./CT8)
+- [CT7 - Registro de ocorrência válido](./CT7)
+- [CT8 - Registro de ocorrência sem dados obrigatórios](./CT8)
 
 ## Valor de Borda
 - [CT9 - Relatório com intervalo de 1 dia](./CT9)
 - [CT10 - Relatório com intervalo inválido](./CT10)
 
 ## Tabela de Decisão
-- [CT11 - Acesso ao perfil do assistido](./CT11)
-- [CT12 - Geração de alerta por medicamento atrasado](./CT12)
+- [CT11 - Troca de turno por perfil de usuário](./CT11)
+- [CT12 - Conflito de tarefas na agenda](./CT12)
