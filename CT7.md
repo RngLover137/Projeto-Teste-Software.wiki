@@ -12,7 +12,7 @@ Verificar que o sistema aceita o registro de uma ocorrência quando todos os dad
 R3
 
 ## Modo(s) de Falha Relacionado(s)
-—
+F3
 
 ## Pré-condições
 Sistema disponível. Usuário autenticado com vínculo ativo ao assistido.
