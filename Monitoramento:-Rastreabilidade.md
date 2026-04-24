@@ -86,3 +86,14 @@ _Lucas Ferreira de Oliveira_
 | TF8 | - | - | - | - | - | - | - | - | P | - | - |
 | TF9 | - | - | - | - | - | - | - | - | - | P | - |
 | TF10| - | - | - | - | - | - | - | - | - | - | P |
+
+---
+
+## Legenda
+
+- P: Pendente  
+- C: Em construção  
+- I: Implementado  
+- A: Aprovado  
+- R: Reprovado  
+- -: Não se aplica 
