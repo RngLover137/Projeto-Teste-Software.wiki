@@ -50,7 +50,7 @@ _Heitor Alves Rebouças_
 
 _Lucas Ferreira de Oliveira_
 
-### Requisitos (continuação)
+### Requisitos
 - R1: Cadastro de usuários
 - R2: Gestão de rotina
 - R3: Registro de ocorrências
@@ -58,14 +58,14 @@ _Lucas Ferreira de Oliveira_
 - R5: Suporte ao familiar
 - R6: Proteção de dados
 
-### Modos de Falha (continuação — Seu Nome)
+### Modos de Falha
 - F6: Troca aceita sem confirmação do novo responsável
 - F7: Tarefa duplicada na agenda
 - F8: Leitura de dado de saúde com atraso
 - F9: Relatório gerado com dados incompletos
 - F10: Usuário visualiza dados sem vínculo ativo
 
-### Testes de Aceite (Seu Nome)
+### Testes de Aceite
 - T6: Verificar troca de turno com confirmação bilateral
 - T7: Verificar bloqueio de tarefa em conflito de horário
 - T8: Verificar exibição de dado de saúde em tempo real
