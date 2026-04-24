@@ -24,6 +24,8 @@ Severidade ↓ / Ocorrência → | 1–3 (Baixa) | 4–6 (Média) | 7–10 (Alta
 
 ---
 
+
+
 ## Lucas Ferreira de Oliveira
 ### Tabela FMEA
 
