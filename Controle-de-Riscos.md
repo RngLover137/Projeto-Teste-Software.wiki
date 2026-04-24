@@ -35,7 +35,7 @@ _Heitor Alves_
  
 ---
 
-_Lucas Ferreira_
+_Lucas Ferreira de Oliveira_
 
 ### Modos de falha cobertos
 
