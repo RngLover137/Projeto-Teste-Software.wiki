@@ -13,12 +13,12 @@
 ## [[Controle de Riscos|Controle-de-Riscos]]
 
 <details>
-<summary><h2><b>Projetos de Teste</b></h2></summary>
+<summary><h3><b>Projetos de Teste</b></h3></summary>
 
 <blockquote>
 
 <details>
-<summary><h3><b>API</b></h3></summary>
+<summary><h4><b>API</b></h4></summary>
 
 <blockquote>
 
@@ -44,7 +44,7 @@
 </details>
 
 <details>
-<summary><h3><b>UI</b></h3></summary>
+<summary><h4><b>UI</b></h4></summary>
 
 <blockquote>
 
