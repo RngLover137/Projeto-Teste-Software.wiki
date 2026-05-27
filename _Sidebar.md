@@ -1,6 +1,6 @@
 ## [[Home|Home]]
 
-## [[Análise e Controle de Risco de Produto|Análise-e-Controle-de-Risco-de-Produto]]
+## [[Análise de Risco | Análise-de-Risco]]
 
 ## Testes
 
