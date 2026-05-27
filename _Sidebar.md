@@ -15,8 +15,12 @@
 <details>
 <summary><h2><b>Projetos de Teste</b></h2></summary>
 
+<blockquote>
+
 <details>
 <summary><h3><b>API</b></h3></summary>
+
+<blockquote>
 
 <details>
 <summary><b>Login</b></summary>
@@ -36,10 +40,13 @@
 4. [[Relatório|Teste-API-Criação-de-Tarefa-Relatório]]
 </details>
 
+</blockquote>
 </details>
 
 <details>
 <summary><h3><b>UI</b></h3></summary>
+
+<blockquote>
 
 <details>
 <summary><b>Login</b></summary>
@@ -55,6 +62,8 @@
 2. [[Relatório|Teste-UI-Criação-de-Tarefa-Relatório]]
 </details>
 
+</blockquote>
 </details>
 
+</blockquote>
 </details>
