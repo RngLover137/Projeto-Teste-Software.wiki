@@ -8,6 +8,8 @@
 
 ## [[Análise de Riscos|Análise-de-Riscos]]
 
+## [[Controle de Riscos|Controle-de-Riscos]]
+
 ## Testes
 
 <details>
