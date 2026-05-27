@@ -20,8 +20,8 @@
 
 * **Login**
   * [[Modelagem|Teste-UI-Login-Modelagem]]
-  * [[Relatório|Teste-UI-Login-Relatorio]]
+  * [[Relatório|Teste-UI-Login-Relatório]]
 * **Criação de Tarefa**
-  * [[Modelagem|Teste-UI-Criacao-de-Tarefa-Modelagem]]
-  * [[Relatório|Teste-UI-Criacao-de-Tarefa-Relatorio]]
+  * [[Modelagem|Teste-UI-Criação-de-Tarefa-Modelagem]]
+  * [[Relatório|Teste-UI-Criação-de-Tarefa-Relatório]]
 </details>
