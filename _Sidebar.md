@@ -12,7 +12,8 @@
 
 ## [[Controle de Riscos|Controle-de-Riscos]]
 
-## Projetos de Teste
+<details>
+<summary><h2><b>Projetos de Teste</b></h2></summary>
 
 <details>
 <summary><h3><b>API</b></h3></summary>
@@ -39,3 +40,4 @@
   * [[Modelagem|Teste-UI-Criação-de-Tarefa-Modelagem]]
   * [[Relatório|Teste-UI-Criação-de-Tarefa-Relatório]]
 </details>
+<details>
