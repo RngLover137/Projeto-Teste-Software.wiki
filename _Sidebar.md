@@ -1,4 +1,4 @@
-### 🧪 Testes
+### Testes
 
 <details>
 <summary><b>API</b></summary>
