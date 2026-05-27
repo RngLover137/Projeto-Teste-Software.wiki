@@ -132,8 +132,62 @@ Adaptação da forma para lidar com outros dispositivos, como tablets, celulares
 
 # 6. Segurança do Sistema
 Protege o sistema contra a malícia e contra falhas do próprio sistema
-
+ 
+> ## Critérios de Medição
+ 
+> ### • Grau de Confidencialidade
+> A razão entre o total de dados acessíveis somente por entidades autorizadas e o total de dados armazenados
+> #### Metodologia
+> Mapear e classificar cada dado armazenado como "confidencial" (se o acesso é restrito por autenticação ou controle de permissão) ou "não confidencial"
+ 
+> ### • Grau de Integridade
+> A razão entre o total de dados protegidos contra modificação não autorizada e o total de dados armazenados
+> #### Metodologia
+> Mapear e classificar cada dado armazenado como "íntegro" (se possui mecanismos que impedem alterações indevidas, como validações, hashes ou logs de auditoria) ou "não íntegro"
+ 
+> ### • Grau de Não-Repúdio
+> A razão entre o total de operações rastreáveis e o total de operações
+> #### Metodologia
+> Mapear e classificar cada operação como "rastreável" (se gera registros suficientes para identificar o autor e o momento da ação) ou "não rastreável"
+ 
+> ### • Grau de Responsabilização
+> A razão entre o total de ações de usuário vinculadas a uma identidade verificável e o total de ações registradas
+> #### Metodologia
+> Mapear e classificar cada ação registrada como "responsabilizável" (se é possível associá-la a um usuário autenticado) ou "não responsabilizável"
+ 
+> ### • Grau de Autenticidade
+> A razão entre o total de identidades verificadas com sucesso e o total de tentativas de autenticação
+> #### Metodologia
+> Aplicar ferramentas ou funções de monitoramento de autenticação para registrar tentativas bem-sucedidas e malsucedidas
+ 
+> ### • Grau de Resistência
+> A razão entre o total de ataques ou acessos indevidos bloqueados e o total de tentativas de ataque ou acesso indevido detectadas
+> #### Metodologia
+> Aplicar ferramentas de simulação de ataques (ex.: testes de penetração) e mapear cada tentativa como "bloqueada" ou "não bloqueada"
+ 
 ***
-
+ 
 # 7. Segurança da Vida
 Protege os seres vivos e os recursos que os afetam contra as ações do sistema
+ 
+> ## Critérios de Medição
+ 
+> ### • Grau de Inocuidade
+> A razão entre o total de operações que não representam risco à vida e o total de operações
+> #### Metodologia
+> Mapear e classificar cada operação como "inócua" (se não pode provocar dano físico, psicológico ou clínico ao usuário ou a terceiros) ou "não inócua"
+ 
+> ### • Grau de Rastreabilidade Clínica
+> A razão entre o total de ações clínicas rastreáveis e o total de ações clínicas registradas
+> #### Metodologia
+> Mapear e classificar cada ação clínica (como administração de medicamentos ou geração de alertas de saúde) como "rastreável" (se é possível identificar autor, momento e contexto da ação) ou "não rastreável"
+ 
+> ### • Grau de Alertabilidade
+> A razão entre o total de situações de risco devidamente sinalizadas e o total de situações de risco identificadas
+> #### Metodologia
+> Mapear e classificar cada situação de risco identificada pelo sistema como "sinalizada" (se gerou notificação ou alerta ao responsável) ou "não sinalizada"
+ 
+> ### • Grau de Contenção
+> A razão entre o total de falhas do sistema sem impacto sobre dados ou ações clínicas e o total de falhas encontradas
+> #### Metodologia
+> Mapear e classificar cada falha como "contida" (se não comprometeu dados clínicos nem desencadeou ações indevidas sobre a vida dos usuários) ou "não contida"
