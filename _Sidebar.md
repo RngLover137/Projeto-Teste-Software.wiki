@@ -1,6 +1,6 @@
 ## [[Home|Home]]
 
-## [[Análise de Risco | Análise-de-Risco]]
+## [[Análise de Riscos | Análise-de-Riscos]]
 
 ## Testes
 
