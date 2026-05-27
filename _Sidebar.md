@@ -6,6 +6,8 @@
 
 ## [[Plano de Qualidade|Plano-de-Qualidade]]
 
+## [[Histórias de Usuário|Histórias-de-Usuário]]
+
 ## [[Análise de Riscos|Análise-de-Riscos]]
 
 ## [[Controle de Riscos|Controle-de-Riscos]]
