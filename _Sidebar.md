@@ -12,7 +12,7 @@
 
 ## [[Controle de Riscos|Controle-de-Riscos]]
 
-## Testes
+## Projetos de Teste
 
 <details>
 <summary><b>API</b></summary>
