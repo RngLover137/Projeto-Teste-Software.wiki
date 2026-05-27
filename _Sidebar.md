@@ -2,9 +2,9 @@
 
 ## [[Regras de Negócio|Regras-de-Negócio]]
 
-## [Lista de Requisitos|Lista-de-Requisitos]]
+## [[Lista de Requisitos|Lista-de-Requisitos]]
 
-## [Plano de Qualidade|Plano-de-Qualidade]]
+## [[Plano de Qualidade|Plano-de-Qualidade]]
 
 ## [[Análise de Riscos|Análise-de-Riscos]]
 
