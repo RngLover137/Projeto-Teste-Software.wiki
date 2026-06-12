@@ -1,145 +1,105 @@
-# Relatório de Execução de Testes — API de Criação de Tarefa
+# Relatório de Execução — Teste de API 1: Cadastro de Usuário
 
-## Endpoint testado
+## Endpoint Testado
 
-`POST /tarefas`
+```
+POST /api/register
+```
 
 ---
 
-## Ambiente de testes
+## Ambiente de Testes
 
 | Item | Valor |
 |------|-------|
 | Ferramenta | Postman |
 | Ambiente | Local (localhost) |
-| Base URL | http://localhost:8080 |
-| Data de execução | 26/05/2026 |
+| Base URL | `http://localhost:3000` |
+| Data de execução | 12/06/2026 |
+| Projeto | Saúde Unida |
 
 ---
 
 ## Casos de Teste e Evidências
 
-### CT01 — Todos os campos válidos (medicacao)
+### CT01 — Senha curta (5 caracteres)
 
-- **Resultado esperado:** `201` — Tarefa criada com sucesso
-- **Resultado obtido:** `201` — Tarefa criada com sucesso
-- **Status:** Aprovado
+| Item | Valor |
+|------|-------|
+| Resultado esperado | `400` — Senha deve ter ao menos 6 caracteres |
+| Resultado obtido | `400` — Senha deve ter ao menos 6 caracteres |
+| Status | ✅ **Aprovado** |
 
-**Evidência (Response Body — Postman)**
-
+**Evidência — Response Body:**
 ```json
 {
-  "status": "sucesso",
-  "mensagem": "Tarefa criada com sucesso",
-  "dados": {
-    "id": "8c67e7ca-18d4-4c11-aac4-8cd393937063",
-    "titulo": "Administrar insulina",
-    "tipo": "medicacao",
-    "horario": "08:00",
-    "responsavelId": "abc123",
-    "assistidoId": "xyz456",
-    "observacao": "",
-    "status": "pendente",
-    "dataCriacao": "2026-05-26T10:31:17Z"
-  }
+  "success": false,
+  "error": "Senha deve ter ao menos 6 caracteres"
 }
 ```
 
 ---
 
-### CT02 — Título ausente
+### CT02 — Senha com 1 caractere (extremo inválido)
 
-- **Resultado esperado:** `400` — Título da tarefa é obrigatório
-- **Resultado obtido:** `400` — Título da tarefa é obrigatório
-- **Status:** Aprovado
+| Item | Valor |
+|------|-------|
+| Resultado esperado | `400` — Senha deve ter ao menos 6 caracteres |
+| Resultado obtido | `400` — Senha deve ter ao menos 6 caracteres |
+| Status | ✅ **Aprovado** |
 
-**Evidência (Response Body — Postman)**
-
+**Evidência — Response Body:**
 ```json
 {
-  "status": "erro",
-  "mensagem": "Título da tarefa é obrigatório",
-  "codigoErro": "TITULO_OBRIGATORIO",
-  "timestamp": "2026-05-26T10:31:40Z"
+  "success": false,
+  "error": "Senha deve ter ao menos 6 caracteres"
 }
 ```
 
 ---
 
-### CT03 — Tipo inválido
+### CT03 — Senha com exatamente 6 caracteres (limite válido)
 
-- **Resultado esperado:** `400` — Tipo inválido
-- **Resultado obtido:** `400` — Tipo inválido
-- **Status:** Aprovado
+| Item | Valor |
+|------|-------|
+| Resultado esperado | `200/201` — Cadastro realizado com sucesso |
+| Resultado obtido | `200` — Cadastro realizado com sucesso |
+| Status | ✅ **Aprovado** |
 
-**Evidência (Response Body — Postman)**
-
+**Evidência — Response Body:**
 ```json
 {
-  "status": "erro",
-  "mensagem": "Tipo inválido. Use: medicacao, alimentacao, consulta, higiene, outro",
-  "codigoErro": "TIPO_INVALIDO",
-  "timestamp": "2026-05-26T10:31:58Z"
+  "success": true
 }
 ```
 
 ---
 
-### CT04 — Horário ausente
+### CT04 — Cadastro completo com senha longa
 
-- **Resultado esperado:** `400` — Horário é obrigatório
-- **Resultado obtido:** `400` — Horário é obrigatório
-- **Status:** Aprovado
+| Item | Valor |
+|------|-------|
+| Resultado esperado | `200/201` — Cadastro realizado com sucesso |
+| Resultado obtido | `200` — Cadastro realizado com sucesso |
+| Status | ✅ **Aprovado** |
 
-**Evidência (Response Body — Postman)**
-
+**Evidência — Response Body:**
 ```json
 {
-  "status": "erro",
-  "mensagem": "Horário é obrigatório",
-  "codigoErro": "HORARIO_OBRIGATORIO",
-  "timestamp": "2026-05-26T10:32:10Z"
+  "success": true
 }
 ```
 
 ---
 
-### CT05 — Todos os campos válidos (consulta)
-
-- **Resultado esperado:** `201` — Tarefa criada com sucesso
-- **Resultado obtido:** `201` — Tarefa criada com sucesso
-- **Status:** Aprovado
-
-**Evidência (Response Body — Postman)**
-
-```json
-{
-  "status": "sucesso",
-  "mensagem": "Tarefa criada com sucesso",
-  "dados": {
-    "id": "3a12f9bc-77d2-4e88-bd31-cc2948104f71",
-    "titulo": "Consulta cardiologista",
-    "tipo": "consulta",
-    "horario": "14:30",
-    "responsavelId": null,
-    "assistidoId": null,
-    "observacao": "",
-    "status": "pendente",
-    "dataCriacao": "2026-05-26T10:32:30Z"
-  }
-}
-```
-
----
-
-## Resumo dos resultados
+## Resumo dos Resultados
 
 | Total de testes | Aprovados | Reprovados |
 |-----------------|-----------|------------|
-| 5 | 5 | 0 |
+| 4 | 4 | 0 |
 
 ---
 
 ## Conclusão
 
-Os testes executados sobre o endpoint `POST /tarefas` com a técnica de Tabela de Decisão apresentaram conformidade com o comportamento esperado. O sistema rejeitou corretamente todas as combinações com campos obrigatórios ausentes ou inválidos, e criou a tarefa com sucesso nas combinações válidas.
+Os testes de validação da senha no endpoint de cadastro apresentaram conformidade com o comportamento esperado. A fronteira de 6 caracteres é respeitada corretamente: valores abaixo retornam erro descritivo e o valor exato no limite (6 caracteres) permite o cadastro com sucesso.
