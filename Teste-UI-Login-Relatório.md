@@ -1,12 +1,6 @@
-# Relatório de Execução de Testes — Interface de Login
+# Relatório de Execução — Teste de Interface 1: Tela de Login
 
-## Tela testada
-
-`/login` — Tela de Login do SaudeUnida
-
----
-
-## Ambiente de testes
+## Ambiente de Testes
 
 | Item | Valor |
 |------|-------|
@@ -14,47 +8,51 @@
 | Biblioteca | SeleniumLibrary |
 | Navegador | Google Chrome |
 | Ambiente | Localhost |
-| URL | http://localhost:3000/login |
-| Data de execução | 26/05/2026 |
+| URL | `http://localhost:3000/login` |
+| Data de execução | 12/06/2026 |
+| Projeto | Saúde Unida |
 
 ---
 
-## Comando de execução utilizado
+## Comando de Execução
 
 ```bash
-robot login.robot
+robot teste_ui_1_login.robot
 ```
 
 ---
 
-## Evidências dos Casos de Teste
+## Casos de Teste e Evidências
 
 | Caso de Teste | Resultado Esperado | Resultado Obtido | Status |
-|---------------|-------------------|-----------------|--------|
-| CT01 — Email formato inválido | Email inválido | Email inválido | Aprovado |
-| CT02 — Email não cadastrado | Email ou senha incorretos | Email ou senha incorretos | Aprovado |
-| CT03 — Credenciais válidas | Login realizado com sucesso | Login realizado com sucesso | Aprovado |
+|---------------|--------------------|-----------------|--------|
+| CT01 — Login válido | Redirect para `/rotinas` | Redirect para `/rotinas` | ✅ Aprovado |
+| CT02 — E-mail inválido | Mensagem: E-mail inválido | Mensagem: E-mail inválido | ✅ Aprovado |
+| CT03 — Senha em branco | Mensagem: Informe a senha | Mensagem: Informe a senha | ✅ Aprovado |
+| CT04 — Credenciais erradas | Mensagem: E-mail ou senha incorretos. | Mensagem: E-mail ou senha incorretos. | ✅ Aprovado |
 
 ---
 
 ## Arquivos de Evidência da Execução
 
+Os arquivos abaixo foram gerados automaticamente pelo Robot Framework após a execução:
+
 | Arquivo | Descrição | Link |
 |---------|-----------|------|
-| report.html | Resumo executivo da execução | [Abrir report.html](../tests/login/report.html) |
-| log.html | Log detalhado da execução | [Abrir log.html](../tests/login/log.html) |
-| output.xml | Resultado bruto da execução | [Abrir output.xml](../tests/login/output.xml) |
+| `report.html` | Resumo executivo da execução | [Abrir report.html](../results/login/report.html) |
+| `log.html` | Log detalhado da execução | [Abrir log.html](../results/login/log.html) |
+| `output.xml` | Resultado bruto da execução | [Abrir output.xml](../results/login/output.xml) |
 
 ---
 
-## Resumo dos resultados
+## Resumo dos Resultados
 
 | Total de testes | Aprovados | Reprovados |
 |-----------------|-----------|------------|
-| 3 | 3 | 0 |
+| 4 | 4 | 0 |
 
 ---
 
 ## Conclusão
 
-Os testes automatizados sobre a tela de login com a técnica de Particionamento de Equivalência no campo email apresentaram conformidade com o comportamento esperado. O sistema exibiu mensagens de erro corretas para emails inválidos e não cadastrados, e realizou o login com sucesso para credenciais válidas.
+Os testes automatizados da tela de login com Robot Framework e SeleniumLibrary apresentaram conformidade com os comportamentos esperados. A interface responde corretamente a entradas inválidas exibindo mensagens de erro específicas e, em caso de sucesso, redireciona o usuário para a área autenticada do sistema.
