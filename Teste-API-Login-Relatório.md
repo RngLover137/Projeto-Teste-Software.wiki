@@ -1,99 +1,106 @@
-# Relatório de Execução de Testes — API de Login
+# Relatório de Execução — Teste de API 2: Login de Usuário
 
-## Endpoint testado
+## Endpoint Testado
 
-`POST /login`
+```
+POST /api/login
+```
 
 ---
 
-## Ambiente de testes
+## Ambiente de Testes
 
 | Item | Valor |
 |------|-------|
 | Ferramenta | Postman |
 | Ambiente | Local (localhost) |
-| Base URL | http://localhost:8080 |
-| Data de execução | 26/05/2026 |
+| Base URL | `http://localhost:3000` |
+| Data de execução | 12/06/2026 |
+| Projeto | Saúde Unida |
 
 ---
 
 ## Casos de Teste e Evidências
 
-### CT01 — Senha abaixo do mínimo (7 caracteres)
+### CT01 — Login com credenciais válidas
 
-- **Resultado esperado:** `401` — Email ou senha incorretos
-- **Resultado obtido:** `401` — Email ou senha incorretos
-- **Status:** Aprovado
+| Item | Valor |
+|------|-------|
+| Resultado esperado | `200` — Login realizado com sucesso |
+| Resultado obtido | `200` — Login realizado com sucesso |
+| Status | ✅ **Aprovado** |
 
-**Evidência (Response Body — Postman)**
-
+**Evidência — Response Body:**
 ```json
 {
-  "status": "erro",
-  "mensagem": "Email ou senha incorretos",
-  "codigoErro": "CREDENCIAIS_INVALIDAS",
-  "timestamp": "2026-05-26T10:15:30Z"
+  "success": true
 }
 ```
 
 ---
 
-### CT02 — Senha no limite mínimo (8 caracteres)
+### CT02 — E-mail com formato inválido
 
-- **Resultado esperado:** `200` — Login realizado com sucesso
-- **Resultado obtido:** `200` — Login realizado com sucesso
-- **Status:** Aprovado
+| Item | Valor |
+|------|-------|
+| Resultado esperado | `400` — E-mail inválido |
+| Resultado obtido | `400` — E-mail inválido |
+| Status | ✅ **Aprovado** |
 
-**Evidência (Response Body — Postman)**
-
+**Evidência — Response Body:**
 ```json
 {
-  "status": "sucesso",
-  "mensagem": "Login realizado com sucesso",
-  "dados": {
-    "id": "6d13cb01-912f-423f-b869-334bcedf2f39",
-    "nome": "João Silva",
-    "email": "usuario@email.com",
-    "perfil": "cuidador",
-    "dataCriacao": "2026-05-26T10:15:30Z"
-  }
+  "success": false,
+  "error": "E-mail inválido"
 }
 ```
 
 ---
 
-### CT03 — Senha acima do mínimo (9 caracteres)
+### CT03 — E-mail não cadastrado
 
-- **Resultado esperado:** `200` — Login realizado com sucesso
-- **Resultado obtido:** `200` — Login realizado com sucesso
-- **Status:** Aprovado
+| Item | Valor |
+|------|-------|
+| Resultado esperado | `401` — E-mail ou senha incorretos. |
+| Resultado obtido | `401` — E-mail ou senha incorretos. |
+| Status | ✅ **Aprovado** |
 
-**Evidência (Response Body — Postman)**
-
+**Evidência — Response Body:**
 ```json
 {
-  "status": "sucesso",
-  "mensagem": "Login realizado com sucesso",
-  "dados": {
-    "id": "9f22ab04-341c-512d-c980-445edfg3f40z",
-    "nome": "Maria Souza",
-    "email": "usuario2@email.com",
-    "perfil": "familiar",
-    "dataCriacao": "2026-05-26T10:17:00Z"
-  }
+  "success": false,
+  "error": "E-mail ou senha incorretos."
 }
 ```
 
 ---
 
-## Resumo dos resultados
+### CT04 — E-mail correto, senha errada
+
+| Item | Valor |
+|------|-------|
+| Resultado esperado | `401` — E-mail ou senha incorretos. |
+| Resultado obtido | `401` — E-mail ou senha incorretos. |
+| Status | ✅ **Aprovado** |
+
+**Evidência — Response Body:**
+```json
+{
+  "success": false,
+  "error": "E-mail ou senha incorretos."
+}
+```
+
+---
+
+## Resumo dos Resultados
 
 | Total de testes | Aprovados | Reprovados |
 |-----------------|-----------|------------|
-| 3 | 3 | 0 |
+| 4 | 4 | 0 |
 
 ---
 
 ## Conclusão
 
-Os testes executados sobre o endpoint `POST /login` com a técnica de Valor de Borda no campo senha apresentaram conformidade com o comportamento esperado. O sistema rejeitou corretamente senhas abaixo do mínimo e aceitou senhas no limite e acima dele.
+Os testes de autenticação do endpoint de login apresentaram conformidade com o comportamento esperado. Destaca-se que a API adota corretamente a prática de segurança de retornar a mesma mensagem genérica para e-mail inexistente e senha incorreta (CT03 e CT04), impedindo enumeração de usuários.
