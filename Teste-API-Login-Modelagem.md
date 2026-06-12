@@ -1,29 +1,21 @@
-# Teste de Interface 1 — Tela de Login: Modelagem
+# Teste de API 2 — Login de Usuário: Modelagem
 
-## Tela Testada
+## Endpoint
 
-`/login` — Tela de login do sistema **Saúde Unida**
+```
+POST /api/login
+```
 
----
-
-## Campos da Interface
-
-| Campo | ID HTML | Tipo |
-|-------|---------|------|
-| E-mail | `email` | `input[type=email]` |
-| Senha | `password` | `input[type=password]` |
-| Botão Entrar | `button[type=submit]` | `button` |
-| Mensagem de erro | `div.bg-red-50` | `div` (visível apenas em erro) |
+(Implementado como Server Action: `loginAction` em `src/lib/actions/auth.ts`)
 
 ---
 
 ## Técnica: Tabela de Decisão
 
-### Condições analisadas
+O endpoint de login possui duas condições independentes que determinam o resultado da autenticação:
 
-- **C1:** E-mail preenchido com formato válido
-- **C2:** Senha preenchida (não vazia)
-- **C3:** Credenciais existem no banco
+- **C1:** E-mail possui formato válido
+- **C2:** Usuário existe no banco e senha está correta
 
 ---
 
@@ -31,64 +23,93 @@
 
 | Condição / Regra | CT01 | CT02 | CT03 | CT04 |
 |------------------|------|------|------|------|
-| C1 — E-mail válido | S | N | S | S |
-| C2 — Senha preenchida | S | S | N | S |
-| C3 — Credenciais corretas | S | — | — | N |
-| **Resultado esperado** | **Redirect `/rotinas`** | **Erro: e-mail inválido** | **Erro: informe a senha** | **Erro: credenciais incorretas** |
+| C1 — E-mail com formato válido | S | N | S | S |
+| C2 — Credenciais corretas (e-mail cadastrado + senha certa) | S | — | N | N* |
+| **Resultado esperado** | **Login realizado** | **E-mail inválido** | **E-mail ou senha incorretos** | **E-mail ou senha incorretos** |
+
+> *CT04: e-mail existe mas senha está errada.  
+> `—` = não se aplica (formato inválido impede a consulta ao banco).
 
 ---
 
 ## Casos de Teste Derivados
 
-### CT01 — Login com dados válidos
+### CT01 — Credenciais válidas (login com sucesso)
 
-| Campo | Valor |
-|-------|-------|
-| E-mail | `teste@email.com` |
-| Senha | `senha123` |
+**Pré-condição:** Usuário `joao@email.com` já cadastrado com senha `senha123`
 
-**Resultado esperado:** Usuário redirecionado para `/rotinas`
+**Entrada:**
+```json
+{
+  "email": "joao@email.com",
+  "password": "senha123"
+}
+```
 
----
-
-### CT02 — E-mail sem formato válido
-
-| Campo | Valor |
-|-------|-------|
-| E-mail | `testeemail.com` |
-| Senha | `senha123` |
-
-**Resultado esperado:** Mensagem de erro `E-mail inválido` visível na tela
+**Resultado esperado:** Login realizado — redirecionamento para `/rotinas`
 
 ---
 
-### CT03 — Senha em branco
+### CT02 — E-mail com formato inválido
 
-| Campo | Valor |
-|-------|-------|
-| E-mail | `teste@email.com` |
-| Senha | *(vazio)* |
+**Entrada:**
+```json
+{
+  "email": "joaoemail.com",
+  "password": "senha123"
+}
+```
 
-**Resultado esperado:** Mensagem de erro `Informe a senha` visível na tela
+**Resultado esperado:**
+```json
+{ "success": false, "error": "E-mail inválido" }
+```
 
 ---
 
-### CT04 — Credenciais incorretas (senha errada)
+### CT03 — E-mail não cadastrado
 
-| Campo | Valor |
-|-------|-------|
-| E-mail | `teste@email.com` |
-| Senha | `senhaErrada` |
+**Entrada:**
+```json
+{
+  "email": "naoexiste@email.com",
+  "password": "senha123"
+}
+```
 
-**Resultado esperado:** Mensagem de erro `E-mail ou senha incorretos.` visível na tela
+**Resultado esperado:**
+```json
+{ "success": false, "error": "E-mail ou senha incorretos." }
+```
+
+---
+
+### CT04 — E-mail correto, senha errada
+
+**Pré-condição:** Usuário `joao@email.com` já cadastrado com senha `senha123`
+
+**Entrada:**
+```json
+{
+  "email": "joao@email.com",
+  "password": "senhaErrada"
+}
+```
+
+**Resultado esperado:**
+```json
+{ "success": false, "error": "E-mail ou senha incorretos." }
+```
+
+> **Observação de segurança:** Os casos CT03 e CT04 retornam a mesma mensagem propositalmente para não revelar se o e-mail está cadastrado (proteção contra enumeração de usuários).
 
 ---
 
 ## Resumo dos Casos de Teste
 
-| ID | C1 | C2 | C3 | Resultado Esperado |
-|----|----|----|----|--------------------|
-| CT01 | S | S | S | Redirect para /rotinas |
-| CT02 | N | S | — | Erro: e-mail inválido |
-| CT03 | S | N | — | Erro: informe a senha |
-| CT04 | S | S | N | Erro: credenciais incorretas |
+| ID | Condições | Entrada | Resultado Esperado |
+|----|-----------|---------|-------------------|
+| CT01 | C1=S, C2=S | E-mail válido + senha correta | Sucesso / redirect |
+| CT02 | C1=N | E-mail sem `@` | Erro: e-mail inválido |
+| CT03 | C1=S, C2=N (e-mail não existe) | E-mail inexistente | Erro: credenciais incorretas |
+| CT04 | C1=S, C2=N (senha errada) | E-mail certo + senha errada | Erro: credenciais incorretas |
