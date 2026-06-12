@@ -1,12 +1,18 @@
-# Documentação da API — Login de Usuário
+# Documentação do Endpoint — Login de Usuário
 
 ## Endpoint
 
-`POST /login`
+```
+POST /api/login
+```
+
+> No projeto **Saúde Unida** (Next.js), este endpoint é implementado como um **Server Action** (`loginAction`) chamado a partir da página `/login`.
+
+---
 
 ## Descrição
 
-Responsável por autenticar um usuário cadastrado no sistema, verificando email e senha.
+Responsável pela autenticação de usuários já cadastrados. Valida formato do e-mail, verifica existência do usuário no banco de dados e confere a senha via comparação com hash bcrypt.
 
 ---
 
@@ -16,55 +22,85 @@ Responsável por autenticar um usuário cadastrado no sistema, verificando email
 
 | Key | Value |
 |-----|-------|
-| Content-Type | application/json |
+| `Content-Type` | `application/json` |
 
-### Body
+### Body (JSON)
 
 ```json
 {
   "email": "string",
-  "senha": "string"
+  "password": "string"
 }
 ```
+
+### Regras de Validação
+
+| Campo | Regra | Mensagem de Erro |
+|-------|-------|-----------------|
+| `email` | Formato de e-mail válido | `E-mail inválido` |
+| `password` | Não pode ser vazio | `Informe a senha` |
+| `email` + `password` | Usuário deve existir e senha deve bater | `E-mail ou senha incorretos.` |
 
 ---
 
 ## Respostas
 
-### 200 — Login realizado com sucesso
+### 200 / Redirect — Login realizado com sucesso
+
+Sessão JWT criada via cookie e redirecionamento para `/rotinas`.
 
 ```json
 {
-  "status": "sucesso",
-  "mensagem": "Login realizado com sucesso",
-  "dados": {
-    "id": "6d13cb01-912f-423f-b869-334bcedf2f39",
-    "nome": "João Silva",
-    "email": "usuario@email.com",
-    "perfil": "cuidador",
-    "dataCriacao": "2026-05-26T10:15:30Z"
-  }
+  "success": true
 }
 ```
 
-### 400 — Campos obrigatórios ausentes
+### 400 — E-mail com formato inválido
 
 ```json
 {
-  "status": "erro",
-  "mensagem": "Email e senha são obrigatórios",
-  "codigoErro": "CAMPOS_OBRIGATORIOS",
-  "timestamp": "2026-05-26T10:15:30Z"
+  "success": false,
+  "error": "E-mail inválido"
 }
 ```
 
-### 401 — Credenciais inválidas
+### 400 — Senha não informada
 
 ```json
 {
-  "status": "erro",
-  "mensagem": "Email ou senha incorretos",
-  "codigoErro": "CREDENCIAIS_INVALIDAS",
-  "timestamp": "2026-05-26T10:15:30Z"
+  "success": false,
+  "error": "Informe a senha"
 }
+```
+
+### 401 — Credenciais incorretas (e-mail não encontrado ou senha errada)
+
+```json
+{
+  "success": false,
+  "error": "E-mail ou senha incorretos."
+}
+```
+
+> A mesma mensagem é retornada para e-mail inexistente e senha errada, protegendo contra enumeração de usuários.
+
+---
+
+## Mecanismo de Autenticação
+
+- Senha armazenada como **hash bcrypt**
+- Autenticação via **JWT** armazenado em cookie HTTP-only
+- Implementado em `src/lib/auth.ts`
+
+---
+
+## Fonte da Implementação
+
+Arquivo: `src/lib/actions/auth.ts`
+
+```typescript
+const LoginSchema = z.object({
+  email: z.string().email("E-mail inválido"),
+  password: z.string().min(1, "Informe a senha"),
+});
 ```
