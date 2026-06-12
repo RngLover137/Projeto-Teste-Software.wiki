@@ -32,7 +32,7 @@
 </details>
 
 <details>
-<summary><b>Criação de Tarefas</b></summary>
+<summary><b>Cadastro</b></summary>
 
 1. [[Documentação|Teste-API-Cadastro-Documentação]]
 2. [[Modelagem|Teste-API-Cadastro-Modelagem]]
