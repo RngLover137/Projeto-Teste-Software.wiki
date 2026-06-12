@@ -25,19 +25,19 @@
 <details>
 <summary><b>Login</b></summary>
 
-1. [[Documentação|Teste-API-Login-Documentação]]
+1. [[Documentação|Teste-API-Login-Documentacao]]
 2. [[Modelagem|Teste-API-Login-Modelagem]]
-3. [[Implementação|Teste-API-Login-Implementação]]
-4. [[Relatório|Teste-API-Login-Relatório]]
+3. [[Implementação|Teste-API-Login-Implementacao]]
+4. [[Relatório|Teste-API-Login-Relatorio]]
 </details>
 
 <details>
 <summary><b>Cadastro</b></summary>
 
-1. [[Documentação|Teste-API-Cadastro-Documentação]]
+1. [[Documentação|Teste-API-Cadastro-Documentacao]]
 2. [[Modelagem|Teste-API-Cadastro-Modelagem]]
-3. [[Implementação|Teste-API-Cadastro-Implementação]]
-4. [[Relatório|Teste-API-Cadastro-Relatório]]
+3. [[Implementação|Teste-API-Cadastro-Implementacao]]
+4. [[Relatório|Teste-API-Cadastro-Relatorio]]
 </details>
 
 </blockquote>
@@ -52,14 +52,14 @@
 <summary><b>Login</b></summary>
 
 1. [[Modelagem|Teste-UI-Login-Modelagem]]
-2. [[Relatório|Teste-UI-Login-Relatório]]
+2. [[Relatório|Teste-UI-Login-Relatorio]]
 </details>
 
 <details>
 <summary><b>Cadastro</b></summary>
 
 1. [[Modelagem|Teste-UI-Cadastro-Modelagem]]
-2. [[Relatório|Teste-UI-Cadastro-Relatório]]
+2. [[Relatório|Teste-UI-Cadastro-Relatorio]]
 </details>
 
 </blockquote>
