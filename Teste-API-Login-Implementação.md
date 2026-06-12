@@ -1,112 +1,155 @@
-# Implementação no Postman — Login de Usuário
+# Implementação no Postman — Teste de API 2: Login de Usuário
 
 ## Endpoint
 
-`POST http://localhost:8080/login`
+```
+POST http://localhost:3000/api/login
+```
 
 ---
 
-## Configuração padrão da requisição
+## Configuração da Requisição
 
 ### Headers
 
 | Key | Value |
 |-----|-------|
-| Content-Type | application/json |
+| `Content-Type` | `application/json` |
 
 ### Autenticação
 
-Não aplicável.
-
-### Pré-condição
-
-O usuário `usuario@email.com` deve estar previamente cadastrado com senha `12345678` (8 chars) e `123456789` (9 chars). Execute `POST /cadastro` antes de rodar os testes de login.
+Não aplicável (endpoint público de autenticação).
 
 ---
 
-## Caso de Teste 01 — Senha abaixo do mínimo (7 caracteres)
+## Pré-condição
+
+Antes de executar os testes CT01 e CT04, cadastre o usuário de teste:
+
+```
+POST http://localhost:3000/api/register
+Body: { "name": "João Teste", "email": "joao@email.com", "password": "senha123" }
+```
+
+---
+
+## Caso de Teste CT01 — Login com credenciais válidas
 
 ### Body (Request)
 
 ```json
 {
-  "email": "usuario@email.com",
-  "senha": "1234567"
+  "email": "joao@email.com",
+  "password": "senha123"
 }
 ```
 
-### Testes (Postman — Tests)
+### Testes (Postman — aba Tests)
+
+```javascript
+pm.test("Status code deve ser 200", function () {
+    pm.response.to.have.status(200);
+});
+
+pm.test("Login realizado com sucesso", function () {
+    var json = pm.response.json();
+    pm.expect(json.success).to.eql(true);
+});
+```
+
+---
+
+## Caso de Teste CT02 — E-mail com formato inválido
+
+### Body (Request)
+
+```json
+{
+  "email": "joaoemail.com",
+  "password": "senha123"
+}
+```
+
+### Testes (Postman — aba Tests)
+
+```javascript
+pm.test("Status code deve ser 400", function () {
+    pm.response.to.have.status(400);
+});
+
+pm.test("Mensagem de e-mail inválido", function () {
+    var json = pm.response.json();
+    pm.expect(json.success).to.eql(false);
+    pm.expect(json.error).to.eql("E-mail inválido");
+});
+```
+
+---
+
+## Caso de Teste CT03 — E-mail não cadastrado
+
+### Body (Request)
+
+```json
+{
+  "email": "naoexiste@email.com",
+  "password": "senha123"
+}
+```
+
+### Testes (Postman — aba Tests)
 
 ```javascript
 pm.test("Status code deve ser 401", function () {
     pm.response.to.have.status(401);
 });
 
-pm.test("Mensagem de credenciais inválidas", function () {
+pm.test("Mensagem de credenciais incorretas", function () {
     var json = pm.response.json();
-    pm.expect(json.mensagem).to.eql("Email ou senha incorretos");
-});
-
-pm.test("Código de erro correto", function () {
-    var json = pm.response.json();
-    pm.expect(json.codigoErro).to.eql("CREDENCIAIS_INVALIDAS");
+    pm.expect(json.success).to.eql(false);
+    pm.expect(json.error).to.eql("E-mail ou senha incorretos.");
 });
 ```
 
 ---
 
-## Caso de Teste 02 — Senha no limite mínimo (8 caracteres)
+## Caso de Teste CT04 — E-mail correto, senha errada
 
 ### Body (Request)
 
 ```json
 {
-  "email": "usuario@email.com",
-  "senha": "12345678"
+  "email": "joao@email.com",
+  "password": "senhaErrada"
 }
 ```
 
-### Testes (Postman — Tests)
+### Testes (Postman — aba Tests)
 
 ```javascript
-pm.test("Status code deve ser 200", function () {
-    pm.response.to.have.status(200);
+pm.test("Status code deve ser 401", function () {
+    pm.response.to.have.status(401);
 });
 
-pm.test("Mensagem de sucesso", function () {
+pm.test("Mensagem de credenciais incorretas", function () {
     var json = pm.response.json();
-    pm.expect(json.mensagem).to.eql("Login realizado com sucesso");
-});
-
-pm.test("Retorna dados do usuário", function () {
-    var json = pm.response.json();
-    pm.expect(json.dados).to.have.property("email");
-    pm.expect(json.dados.email).to.eql("usuario@email.com");
+    pm.expect(json.success).to.eql(false);
+    pm.expect(json.error).to.eql("E-mail ou senha incorretos.");
 });
 ```
 
 ---
 
-## Caso de Teste 03 — Senha acima do mínimo (9 caracteres)
+## Passo a Passo — Configuração e Execução
 
-### Body (Request)
-
-```json
-{
-  "email": "usuario2@email.com",
-  "senha": "123456789"
-}
-```
-
-### Testes (Postman — Tests)
-
-```javascript
-pm.test("Status code deve ser 200", function () {
-    pm.response.to.have.status(200);
-});
-
-pm.test("Mensagem de sucesso", function () {
-    var json = pm.response.json();
-    pm.expect(json.mensagem).to.eql("Login realizado com sucesso");
-});
-```
+1. Instale e abra o **Postman**
+2. Abra (ou crie) a Collection `Saúde Unida - Testes`
+3. Crie uma pasta `Teste API 2 - Login`
+4. Para cada CT, crie um Request com:
+   - Método: `POST`
+   - URL: `http://localhost:3000/api/login`
+   - Aba **Body** → `raw` → `JSON` → cole o body
+   - Aba **Tests** → cole o script
+5. Execute a pré-condição para criar o usuário `joao@email.com`
+6. Inicie o servidor: `npm run dev`
+7. Execute os requests e verifique **Test Results**
