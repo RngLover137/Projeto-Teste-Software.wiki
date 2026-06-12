@@ -34,10 +34,10 @@
 <details>
 <summary><b>Criação de Tarefas</b></summary>
 
-1. [[Documentação|Teste-API-Criação-de-Tarefa-Documentação]]
-2. [[Modelagem|Teste-API-Criação-de-Tarefa-Modelagem]]
-3. [[Implementação|Teste-API-Criação-de-Tarefa-Implementação]]
-4. [[Relatório|Teste-API-Criação-de-Tarefa-Relatório]]
+1. [[Documentação|Teste-API-Cadastro-Documentação]]
+2. [[Modelagem|Teste-API-Cadastro-Modelagem]]
+3. [[Implementação|Teste-API-Cadastro-Implementação]]
+4. [[Relatório|Teste-API-Cadastro-Relatório]]
 </details>
 
 </blockquote>
@@ -56,10 +56,10 @@
 </details>
 
 <details>
-<summary><b>Criação de Tarefa</b></summary>
+<summary><b>Cadastro</b></summary>
 
-1. [[Modelagem|Teste-UI-Criação-de-Tarefa-Modelagem]]
-2. [[Relatório|Teste-UI-Criação-de-Tarefa-Relatório]]
+1. [[Modelagem|Teste-UI-Cadastro-Modelagem]]
+2. [[Relatório|Teste-UI-Cadastro-Relatório]]
 </details>
 
 </blockquote>
