@@ -1,62 +1,115 @@
-# Modelagem de Teste de API — Valor de Borda
+# Teste de API 2 — Login de Usuário: Modelagem
 
 ## Endpoint
 
-`POST /login`
+```
+POST /api/login
+```
+
+(Implementado como Server Action: `loginAction` em `src/lib/actions/auth.ts`)
 
 ---
 
-## Técnica: Valor de Borda — Campo Senha
+## Técnica: Tabela de Decisão
 
-A técnica de Valor de Borda é aplicada sobre o campo `senha` no endpoint de login. O limite relevante é o comprimento mínimo aceito: **8 caracteres**. Os valores de borda testados são: 7 caracteres (abaixo do mínimo), 8 caracteres (no limite válido) e 9 caracteres (acima do limite).
+O endpoint de login possui duas condições independentes que determinam o resultado da autenticação:
 
----
-
-## Valores de Borda — Comprimento da Senha
-
-| Índice | Valor | Comprimento | Descrição | Resultado Esperado |
-|--------|-------|-------------|-----------|-------------------|
-| VB1 | `"1234567"` | 7 | Abaixo do mínimo | Credenciais inválidas |
-| VB2 | `"12345678"` | 8 | Exatamente no limite | Login realizado com sucesso |
-| VB3 | `"123456789"` | 9 | Acima do mínimo | Login realizado com sucesso |
+- **C1:** E-mail possui formato válido
+- **C2:** Usuário existe no banco e senha está correta
 
 ---
 
-## Casos de Teste
+## Tabela de Decisão
 
-### CT01 — VB1: Senha abaixo do mínimo (7 caracteres)
+| Condição / Regra | CT01 | CT02 | CT03 | CT04 |
+|------------------|------|------|------|------|
+| C1 — E-mail com formato válido | S | N | S | S |
+| C2 — Credenciais corretas (e-mail cadastrado + senha certa) | S | — | N | N* |
+| **Resultado esperado** | **Login realizado** | **E-mail inválido** | **E-mail ou senha incorretos** | **E-mail ou senha incorretos** |
 
+> *CT04: e-mail existe mas senha está errada.  
+> `—` = não se aplica (formato inválido impede a consulta ao banco).
+
+---
+
+## Casos de Teste Derivados
+
+### CT01 — Credenciais válidas (login com sucesso)
+
+**Pré-condição:** Usuário `joao@email.com` já cadastrado com senha `senha123`
+
+**Entrada:**
 ```json
 {
-  "email": "usuario@email.com",
-  "senha": "1234567"
+  "email": "joao@email.com",
+  "password": "senha123"
 }
 ```
 
-**Resultado esperado:** `401` — Credenciais inválidas
+**Resultado esperado:** Login realizado — redirecionamento para `/rotinas`
 
 ---
 
-### CT02 — VB2: Senha no limite mínimo (8 caracteres)
+### CT02 — E-mail com formato inválido
 
+**Entrada:**
 ```json
 {
-  "email": "usuario@email.com",
-  "senha": "12345678"
+  "email": "joaoemail.com",
+  "password": "senha123"
 }
 ```
 
-**Resultado esperado:** `200` — Login realizado com sucesso
+**Resultado esperado:**
+```json
+{ "success": false, "error": "E-mail inválido" }
+```
 
 ---
 
-### CT03 — VB3: Senha acima do mínimo (9 caracteres)
+### CT03 — E-mail não cadastrado
 
+**Entrada:**
 ```json
 {
-  "email": "usuario@email.com",
-  "senha": "123456789"
+  "email": "naoexiste@email.com",
+  "password": "senha123"
 }
 ```
 
-**Resultado esperado:** `200` — Login realizado com sucesso
+**Resultado esperado:**
+```json
+{ "success": false, "error": "E-mail ou senha incorretos." }
+```
+
+---
+
+### CT04 — E-mail correto, senha errada
+
+**Pré-condição:** Usuário `joao@email.com` já cadastrado com senha `senha123`
+
+**Entrada:**
+```json
+{
+  "email": "joao@email.com",
+  "password": "senhaErrada"
+}
+```
+
+**Resultado esperado:**
+```json
+{ "success": false, "error": "E-mail ou senha incorretos." }
+```
+
+> **Observação de segurança:** Os casos CT03 e CT04 retornam a mesma mensagem propositalmente para não revelar se o e-mail está cadastrado (proteção contra enumeração de usuários).
+
+---
+
+## Resumo dos Casos de Teste
+
+| ID | Condições | Entrada | Resultado Esperado |
+|----|-----------|---------|-------------------|
+| CT01 | C1=S, C2=S | E-mail válido + senha correta | Sucesso / redirect |
+| CT02 | C1=N | E-mail sem `@` | Erro: e-mail inválido |
+| CT03 | C1=S, C2=N (e-mail não existe) | E-mail inexistente | Erro: credenciais incorretas |
+| CT04 | C1=S, C2=N (senha errada) | E-mail certo + senha errada | Erro: credenciais incorretas |
