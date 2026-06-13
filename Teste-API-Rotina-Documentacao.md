@@ -1,9 +1,10 @@
 # Documentação do Endpoint — Edição e Exclusão de Rotina
 
 ## Endpoint
+```
 PUT /api/rotinas/[id]
-
 DELETE /api/rotinas/[id]
+```
 > No projeto **Saúde Unida** (Next.js), estes endpoints são implementados como **Server Actions** (`updateRoutineAction` e `deleteRoutineAction`) chamados a partir da página `/rotinas/[id]`.
 
 ---
