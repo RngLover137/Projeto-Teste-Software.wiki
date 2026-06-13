@@ -50,6 +50,7 @@ Body: { "name": "João Teste", "email": "joao@email.com", "password": "senha123"
 pm.test("Status code deve ser 200", function () {
     pm.response.to.have.status(200);
 });
+```
 
 ---
 
@@ -70,7 +71,6 @@ pm.test("Status code deve ser 200", function () {
 pm.test("Status code deve ser 400", function () {
     pm.response.to.have.status(400);
 });
-
 ```
 
 ---
