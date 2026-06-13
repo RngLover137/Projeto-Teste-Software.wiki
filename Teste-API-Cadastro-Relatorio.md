@@ -3,7 +3,7 @@
 ## Endpoint Testado
 
 ```
-POST /api/register
+POST /api/cadastro
 ```
 
 ---
