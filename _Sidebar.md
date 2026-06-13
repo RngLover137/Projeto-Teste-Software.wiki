@@ -40,6 +40,15 @@
 4. [[Relatório|Teste-API-Cadastro-Relatorio]]
 </details>
 
+<details>
+<summary><b>Rotina</b></summary>
+
+1. [[Documentação|Teste-API-Rotina-Documentacao]]
+2. [[Modelagem|Teste-API-Rotina-Modelagem]]
+3. [[Implementação|Teste-API-Rotina-Implementacao]]
+4. [[Relatório|Teste-API-Rotina-Relatorio]]
+</details>
+
 </blockquote>
 </details>
 
@@ -60,6 +69,13 @@
 
 1. [[Modelagem|Teste-UI-Cadastro-Modelagem]]
 2. [[Relatório|Teste-UI-Cadastro-Relatorio]]
+</details>
+
+<details>
+<summary><b>Rotina</b></summary>
+
+1. [[Modelagem|Teste-UI-Rotina-Modelagem]]
+2. [[Relatório|Teste-UI-Rotina-Relatorio]]
 </details>
 
 </blockquote>
