@@ -52,15 +52,15 @@ pm.test("Mensagem de senha inválida", function () {
 
 ---
 
-## Caso de Teste CT02 — Senha com 1 caractere (extremo inválido)
+## Caso de Teste CT02 — Email com formato inválido
 
 ### Body (Request)
 
 ```json
 {
   "name": "Maria Silva",
-  "email": "maria2@email.com",
-  "password": "a"
+  "email": "mariasilva.com",
+  "password": "abc123"
 }
 ```
 
@@ -71,10 +71,10 @@ pm.test("Status code deve ser 400", function () {
     pm.response.to.have.status(400);
 });
 
-pm.test("Mensagem de senha inválida", function () {
+pm.test("Mensagem de e-mail inválido", function () {
     var json = pm.response.json();
     pm.expect(json.success).to.eql(false);
-    pm.expect(json.error).to.eql("Senha deve ter ao menos 6 caracteres");
+    pm.expect(json.error).to.eql("E-mail inválido");
 });
 ```
 
