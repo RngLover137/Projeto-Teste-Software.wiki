@@ -3,7 +3,7 @@
 ## Endpoint
 
 ```
-POST /api/auth/register
+POST /api/cadastro
 ```
 
 (Implementado como Server Action: `registerAction` em `src/lib/actions/auth.ts`)
