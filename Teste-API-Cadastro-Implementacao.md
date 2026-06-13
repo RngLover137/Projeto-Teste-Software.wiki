@@ -3,10 +3,10 @@
 ## Endpoint
 
 ```
-POST http://localhost:3000/api/cadastro
+POST http://localhost:3000/api/register
 ```
 
-> **Observação:** O projeto usa Next.js Server Actions. Para testar via Postman, crie uma rota API wrapper em `src/app/api/cadastro/route.ts` que chama a mesma lógica de validação, ou utilize os testes diretamente na interface do navegador. Os scripts abaixo assumem que tal rota existe.
+> **Observação:** O projeto usa Next.js Server Actions. Para testar via Postman, crie uma rota API wrapper em `src/app/api/register/route.ts` que chama a mesma lógica de validação, ou utilize os testes diretamente na interface do navegador. Os scripts abaixo assumem que tal rota existe.
 
 ---
 
@@ -52,15 +52,15 @@ pm.test("Mensagem de senha inválida", function () {
 
 ---
 
-## Caso de Teste CT02 — Email com formato inválido
+## Caso de Teste CT02 — Senha com 1 caractere (extremo inválido)
 
 ### Body (Request)
 
 ```json
 {
   "name": "Maria Silva",
-  "email": "mariasilva.com",
-  "password": "abc123"
+  "email": "maria2@email.com",
+  "password": "a"
 }
 ```
 
@@ -71,10 +71,10 @@ pm.test("Status code deve ser 400", function () {
     pm.response.to.have.status(400);
 });
 
-pm.test("Mensagem de e-mail inválido", function () {
+pm.test("Mensagem de senha inválida", function () {
     var json = pm.response.json();
     pm.expect(json.success).to.eql(false);
-    pm.expect(json.error).to.eql("E-mail inválido");
+    pm.expect(json.error).to.eql("Senha deve ter ao menos 6 caracteres");
 });
 ```
 
