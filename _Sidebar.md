@@ -49,6 +49,15 @@
 4. [[Relatório|Teste-API-Rotina-Relatorio]]
 </details>
 
+<details>
+<summary><b>Tarefa</b></summary>
+
+1. [[Documentação|Teste-API-Tarefa-Documentacao]]
+2. [[Modelagem|Teste-API-Tarefa-Modelagem]]
+3. [[Implementação|Teste-API-Tarefa-Implementacao]]
+4. [[Relatório|Teste-API-Tarefa-Relatorio]]
+</details>
+
 </blockquote>
 </details>
 
@@ -76,6 +85,13 @@
 
 1. [[Modelagem|Teste-UI-Rotina-Modelagem]]
 2. [[Relatório|Teste-UI-Rotina-Relatorio]]
+</details>
+
+<details>
+<summary><b>Tarefa</b></summary>
+
+1. [[Modelagem|Teste-UI-Tarefa-Modelagem]]
+2. [[Relatório|Teste-UI-Tarefa-Relatorio]]
 </details>
 
 </blockquote>
