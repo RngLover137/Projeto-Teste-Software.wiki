@@ -6,7 +6,7 @@
 POST http://localhost:3000/api/cadastro
 ```
 
-> **Observação:** O projeto usa Next.js Server Actions. Para testar via Postman, crie uma rota API wrapper em `src/app/api/register/route.ts` que chama a mesma lógica de validação, ou utilize os testes diretamente na interface do navegador. Os scripts abaixo assumem que tal rota existe.
+> **Observação:** O projeto usa Next.js Server Actions. Para testar via Postman, crie uma rota API wrapper em `src/app/api/cadastro/route.ts` que chama a mesma lógica de validação, ou utilize os testes diretamente na interface do navegador. Os scripts abaixo assumem que tal rota existe.
 
 ---
 
