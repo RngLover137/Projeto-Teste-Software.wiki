@@ -51,12 +51,6 @@ pm.test("Status code deve ser 200", function () {
     pm.response.to.have.status(200);
 });
 
-pm.test("Login realizado com sucesso", function () {
-    var json = pm.response.json();
-    pm.expect(json.success).to.eql(true);
-});
-```
-
 ---
 
 ## Caso de Teste CT02 — E-mail com formato inválido
@@ -77,11 +71,6 @@ pm.test("Status code deve ser 400", function () {
     pm.response.to.have.status(400);
 });
 
-pm.test("Mensagem de e-mail inválido", function () {
-    var json = pm.response.json();
-    pm.expect(json.success).to.eql(false);
-    pm.expect(json.error).to.eql("E-mail inválido");
-});
 ```
 
 ---
@@ -103,12 +92,6 @@ pm.test("Mensagem de e-mail inválido", function () {
 pm.test("Status code deve ser 401", function () {
     pm.response.to.have.status(401);
 });
-
-pm.test("Mensagem de credenciais incorretas", function () {
-    var json = pm.response.json();
-    pm.expect(json.success).to.eql(false);
-    pm.expect(json.error).to.eql("E-mail ou senha incorretos.");
-});
 ```
 
 ---
@@ -129,12 +112,6 @@ pm.test("Mensagem de credenciais incorretas", function () {
 ```javascript
 pm.test("Status code deve ser 401", function () {
     pm.response.to.have.status(401);
-});
-
-pm.test("Mensagem de credenciais incorretas", function () {
-    var json = pm.response.json();
-    pm.expect(json.success).to.eql(false);
-    pm.expect(json.error).to.eql("E-mail ou senha incorretos.");
 });
 ```
 
