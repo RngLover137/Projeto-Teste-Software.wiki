@@ -1,4 +1,21 @@
-rotina implementação
+# Implementação no Postman — Teste de API: Edição e Exclusão de Rotina
+
+## Endpoint
+
+`PUT http://localhost:3000/api/rotinas/[id]`
+
+`DELETE http://localhost:3000/api/rotinas/[id]`
+
+---
+
+## Configuração da Requisição
+
+### Headers
+
+| Key | Value |
+|---|---|
+| `Content-Type` | `application/json` |
+| `Cookie` | `su_session=<token>` |
 
 ### Autenticação
 
@@ -113,3 +130,102 @@ pm.test("Mensagem de sem permissão", function () {
 ### CT04 — Edição válida
 
 **Método:** `PUT`
+**URL:** `http://localhost:3000/api/rotinas/{id}`
+
+**Body:**
+```json
+{
+  "name": "Rotina Atualizada",
+  "description": "Nova descrição"
+}
+```
+
+**Testes (Postman — aba Tests):**
+```javascript
+pm.test("Status code deve ser 200", function () {
+    pm.response.to.have.status(200);
+});
+
+pm.test("Mensagem de sucesso", function () {
+    var json = pm.response.json();
+    pm.expect(json.success).to.eql(true);
+    pm.expect(json.message).to.eql("Rotina atualizada.");
+});
+```
+
+---
+
+### CT05 — Sem autenticação (Exclusão)
+
+**Método:** `DELETE`
+**URL:** `http://localhost:3000/api/rotinas/{id}`
+**Remova o cookie `su_session` dos headers**
+
+**Testes (Postman — aba Tests):**
+```javascript
+pm.test("Status code deve ser 401", function () {
+    pm.response.to.have.status(401);
+});
+
+pm.test("Mensagem de não autenticado", function () {
+    var json = pm.response.json();
+    pm.expect(json.success).to.eql(false);
+    pm.expect(json.error).to.eql("Não autenticado.");
+});
+```
+
+---
+
+### CT06 — Sem permissão para excluir
+
+**Método:** `DELETE`
+**URL:** `http://localhost:3000/api/rotinas/{id}`
+**Use o token de um usuário com papel `viewer`**
+
+**Testes (Postman — aba Tests):**
+```javascript
+pm.test("Status code deve ser 403", function () {
+    pm.response.to.have.status(403);
+});
+
+pm.test("Mensagem de sem permissão", function () {
+    var json = pm.response.json();
+    pm.expect(json.success).to.eql(false);
+    pm.expect(json.error).to.eql("Apenas administradores podem apagar a rotina.");
+});
+```
+
+---
+
+### CT07 — Exclusão válida
+
+**Método:** `DELETE`
+**URL:** `http://localhost:3000/api/rotinas/{id}`
+
+**Testes (Postman — aba Tests):**
+```javascript
+pm.test("Status code deve ser 200", function () {
+    pm.response.to.have.status(200);
+});
+
+pm.test("Exclusão realizada com sucesso", function () {
+    var json = pm.response.json();
+    pm.expect(json.success).to.eql(true);
+});
+```
+
+---
+
+## Passo a Passo — Configuração e Execução
+
+1. Instale e abra o **Postman**
+2. Crie uma nova **Collection** chamada `Saúde Unida - Testes`
+3. Crie uma pasta `Teste API - Rotina`
+4. Para cada CT, crie um Request com:
+   - Método: `PUT` ou `DELETE`
+   - URL: `http://localhost:3000/api/rotinas/{id}`
+   - Aba **Headers** → adicione `Content-Type` e `Cookie`
+   - Aba **Body** → raw → JSON → cole o body (quando necessário)
+   - Aba **Tests** → cole o script
+5. Inicie o servidor: `npm run dev`
+6. Execute os requests e verifique os resultados em **Test Results**
