@@ -1,12 +1,14 @@
-# Relatório de Execução — Teste de API: Edição e Exclusão de Rotina
+# Relatório de Execução — Teste de Interface: Edição e Exclusão de Rotina
 
 ## Ambiente de Testes
 
 | Item | Valor |
 |---|---|
-| Ferramenta | Postman |
+| Ferramenta | Robot Framework |
+| Biblioteca | SeleniumLibrary |
+| Navegador | Google Chrome |
 | Ambiente | Localhost |
-| Base URL | http://localhost:3000 |
+| URL | http://localhost:3000/rotinas/[id] |
 | Data de execução | 14/06/2026 |
 | Projeto | Saúde Unida |
 
@@ -14,122 +16,47 @@
 
 ## Comando de Execução
 
-`PUT http://localhost:3000/api/rotinas/{id}`
-
-`DELETE http://localhost:3000/api/rotinas/{id}`
+```cmd
+robot --outputdir robot/rotina robot/rotina/rotina.robot
+```
 
 ---
 
 ## Casos de Teste e Evidências
 
-### CT01 — Nome inválido
+### CT01 — Edição válida
 
-**Resultado esperado:** `400 — Nome deve ter ao menos 2 caracteres`
-**Resultado obtido:** `400 — Nome deve ter ao menos 2 caracteres`
+**Resultado esperado:** Rotina atualizada com sucesso, nome alterado na tela
+**Resultado obtido:** Rotina atualizada com sucesso, nome alterado na tela
 **Status:** ✅ Aprovado
-
-**Evidência (Response Body):**
-```json
-{
-  "success": false,
-  "error": "Nome deve ter ao menos 2 caracteres"
-}
-```
 
 ---
 
-### CT02 — Sem autenticação (Edição)
+### CT02 — Cancelar edição
 
-**Resultado esperado:** `401 — Não autenticado.`
-**Resultado obtido:** `401 — Não autenticado.`
+**Resultado esperado:** Modal fechado sem alterações
+**Resultado obtido:** Modal fechado sem alterações
 **Status:** ✅ Aprovado
-
-**Evidência (Response Body):**
-```json
-{
-  "success": false,
-  "error": "Não autenticado."
-}
-```
 
 ---
 
-### CT03 — Sem permissão para editar
+### CT03 — Exclusão válida
 
-**Resultado esperado:** `403 — Apenas administradores podem editar a rotina.`
-**Resultado obtido:** `403 — Apenas administradores podem editar a rotina.`
+**Resultado esperado:** Redirecionamento para `/rotinas`
+**Resultado obtido:** Redirecionamento para `/rotinas`
 **Status:** ✅ Aprovado
-
-**Evidência (Response Body):**
-```json
-{
-  "success": false,
-  "error": "Apenas administradores podem editar a rotina."
-}
-```
 
 ---
 
-### CT04 — Edição válida
+## Arquivos de Evidência da Execução
 
-**Resultado esperado:** `200 — Rotina atualizada.`
-**Resultado obtido:** `200 — Rotina atualizada.`
-**Status:** ✅ Aprovado
+Os arquivos abaixo foram gerados automaticamente pelo Robot Framework após a execução:
 
-**Evidência (Response Body):**
-```json
-{
-  "success": true,
-  "message": "Rotina atualizada."
-}
-```
-
----
-
-### CT05 — Sem autenticação (Exclusão)
-
-**Resultado esperado:** `401 — Não autenticado.`
-**Resultado obtido:** `401 — Não autenticado.`
-**Status:** ✅ Aprovado
-
-**Evidência (Response Body):**
-```json
-{
-  "success": false,
-  "error": "Não autenticado."
-}
-```
-
----
-
-### CT06 — Sem permissão para excluir
-
-**Resultado esperado:** `403 — Apenas administradores podem apagar a rotina.`
-**Resultado obtido:** `403 — Apenas administradores podem apagar a rotina.`
-**Status:** ✅ Aprovado
-
-**Evidência (Response Body):**
-```json
-{
-  "success": false,
-  "error": "Apenas administradores podem apagar a rotina."
-}
-```
-
----
-
-### CT07 — Exclusão válida
-
-**Resultado esperado:** `200 — Exclusão realizada com sucesso`
-**Resultado obtido:** `200 — Exclusão realizada com sucesso`
-**Status:** ✅ Aprovado
-
-**Evidência (Response Body):**
-```json
-{
-  "success": true
-}
-```
+| Arquivo | Descrição | Link |
+|---|---|---|
+| report.html | Resumo executivo da execução | [Abrir report.html](https://github.com/RngLover137/Projeto-Teste-Software/blob/main/robot/rotina/report.html) |
+| log.html | Log detalhado da execução | [Abrir log.html](https://github.com/RngLover137/Projeto-Teste-Software/blob/main/robot/rotina/log.html) |
+| output.xml | Resultado bruto da execução | [Abrir output.xml](https://github.com/RngLover137/Projeto-Teste-Software/blob/main/robot/rotina/output.xml) |
 
 ---
 
@@ -137,10 +64,10 @@
 
 | Total de testes | Aprovados | Reprovados |
 |---|---|---|
-| 7 | 7 | 0 |
+| 3 | 3 | 0 |
 
 ---
 
 ## Conclusão
 
-Os testes executados no Postman apresentaram conformidade com o comportamento esperado dos endpoints de edição e exclusão de rotina, sem divergências entre os resultados esperados e os resultados obtidos. O sistema validou corretamente as regras de autenticação, permissão e validação de dados.
+Os testes automatizados da tela de edição e exclusão de rotina com Robot Framework e SeleniumLibrary apresentaram conformidade com os comportamentos esperados. O sistema atualizou corretamente os dados da rotina e realizou a exclusão com redirecionamento adequado para a lista de rotinas.
