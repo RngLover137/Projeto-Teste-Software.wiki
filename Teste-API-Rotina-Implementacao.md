@@ -1,21 +1,4 @@
-# Implementação no Postman — Teste de API: Edição e Exclusão de Rotina
-
-## Endpoint
-
-`PUT http://localhost:3000/api/rotinas/[id]`
-
-`DELETE http://localhost:3000/api/rotinas/[id]`
-
----
-
-## Configuração da Requisição
-
-### Headers
-
-| Key | Value |
-|---|---|
-| `Content-Type` | `application/json` |
-| `Cookie` | `su_session=<token>` |
+rotina implementação
 
 ### Autenticação
 
